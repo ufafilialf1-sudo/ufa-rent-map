@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:12:04",
+ "generated_at": "2026-11-30T19:25:08",
  "checked_at": "2026-11-30",
  "source": "Авито",
  "counts": {},
@@ -421,6 +421,307 @@
    "geo_precision": "none",
    "status": "actual",
    "checked_at": "2026-11-30"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_58_m_v_magazine_pyaterochka_7728004729",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_58_m_v_magazine_pyaterochka_7728004729",
+   "source": "Авито",
+   "avito_id": "7728004729",
+   "address": "село Акбердино, улица Аквалангистов, 2/3",
+   "address_raw": "С. Акбердино, ул. Аквалангистов, 2/3",
+   "title": "Торговая площадь, 58 м² в магазине \"Пятерочка\"",
+   "area": 58.0,
+   "price": 35000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-11-30"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/vysokiy_avto_i_peshiy_traffik_parkovka_282.8_m_8495033467",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/vysokiy_avto_i_peshiy_traffik_parkovka_282.8_m_8495033467",
+   "source": "Авито",
+   "avito_id": "8495033467",
+   "address": "улица Первомайская, 94",
+   "address_raw": "Первомайская ул., 94",
+   "title": "Высокий авто и пеший траффик, + парковка, 282.8 м²",
+   "area": 282.8,
+   "price": 2010,
+   "category": "торговое помещение",
+   "lat": 54.8072019,
+   "lon": 56.1094956,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Училище № 2",
+    "m": 648
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ufa_gvardeyskaya_ulitsa_581_130_m_8387934178",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ufa_gvardeyskaya_ulitsa_581_130_m_8387934178",
+   "source": "Авито",
+   "avito_id": "8387934178",
+   "address": "Гвардейская улица, 58/1, 130 м²",
+   "address_raw": "Уфа, Гвардейская улица, 58/1, 130 м²",
+   "title": "Уфа, Гвардейская улица, 58/1, 130 м²",
+   "area": 130.0,
+   "price": 1300,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-11-30"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_70_m_na_vezde_k_tts_raduga_8348802574",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_70_m_na_vezde_k_tts_raduga_8348802574",
+   "source": "Авито",
+   "avito_id": "8348802574",
+   "address": "улица Трамвайная, 13/1",
+   "address_raw": "Трамвайная ул., 13/1",
+   "title": "Склад 70 м² на въезде к ТЦ \"Радуга\"",
+   "area": 70.0,
+   "price": 21000,
+   "category": "торговое помещение",
+   "lat": 54.7994706,
+   "lon": 56.0917732,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Училище № 2",
+    "m": 1621
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/83_m_pod_ofis-sport-tvorchestvo-tantsy_8439889575",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/83_m_pod_ofis-sport-tvorchestvo-tantsy_8439889575",
+   "source": "Авито",
+   "avito_id": "8439889575",
+   "address": "улица Кировоградская, 18/1",
+   "address_raw": "Кировоградская ул., 18/1",
+   "title": "83 м² под офис-спорт-творчество-танцы",
+   "area": 83.0,
+   "price": 40000,
+   "category": "торговое помещение",
+   "lat": 54.7460741,
+   "lon": 55.9737407,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 657
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pavilon_9_m_vezd_na_radugu_so_skladami_8358967460",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pavilon_9_m_vezd_na_radugu_so_skladami_8358967460",
+   "source": "Авито",
+   "avito_id": "8358967460",
+   "address": "улица Трамвайная, 13/2",
+   "address_raw": "Трамвайная ул., 13/2",
+   "title": "Павильон 9 м² въезд на Радугу, со складами",
+   "area": 9.0,
+   "price": 10000,
+   "category": "помещение свободного назначения",
+   "lat": 54.799668,
+   "lon": 56.0914585,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Училище № 2",
+    "m": 1636
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/354_m_pod_sport-ofis-tantsy-proizvodstvo_8397743920",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/354_m_pod_sport-ofis-tantsy-proizvodstvo_8397743920",
+   "source": "Авито",
+   "avito_id": "8397743920",
+   "address": "улица Кировоградская, 18/1",
+   "address_raw": "Кировоградская ул., 18/1",
+   "title": "354 м² под спорт-офис-танцы-производство",
+   "area": 354.0,
+   "price": 97000,
+   "category": "торговое помещение",
+   "lat": 54.7460741,
+   "lon": 55.9737407,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 657
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_74_m_442548767",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_74_m_442548767",
+   "source": "Авито",
+   "avito_id": "442548767",
+   "address": "улица Айская, 75/1",
+   "address_raw": "Айская ул., 75/1",
+   "title": "Торговая площадь, 74 м²",
+   "area": 74.0,
+   "price": 84000,
+   "category": "торговое помещение",
+   "lat": 54.7332008,
+   "lon": 55.9784058,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "Общежитие ФА",
+    "m": 326
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_41.2_m_8578297607",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_41.2_m_8578297607",
+   "source": "Авито",
+   "avito_id": "8578297607",
+   "address": "улица Революционная, 129",
+   "address_raw": "Революционная ул., 129",
+   "title": "Торговая площадь, 41.2 м²",
+   "area": 41.2,
+   "price": 55000,
+   "category": "торговое помещение",
+   "lat": 54.7335138,
+   "lon": 55.9680586,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 249
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_61.8_m_8484673903",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_61.8_m_8484673903",
+   "source": "Авито",
+   "avito_id": "8484673903",
+   "address": "улица Первомайская, 50",
+   "address_raw": "Первомайская ул., 50",
+   "title": "Торговая площадь, 61.8 м²",
+   "area": 61.8,
+   "price": 120000,
+   "category": "торговое помещение",
+   "lat": 54.8126563,
+   "lon": 56.0910769,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Профессиональный лицей № 155",
+    "m": 834
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_8371850907",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_8371850907",
+   "source": "Авито",
+   "avito_id": "8371850907",
+   "address": "улица Коммунистическая, 40А",
+   "address_raw": "Коммунистическая ул., 40А",
+   "title": "Торговая площадь",
+   "area": null,
+   "price": 75000,
+   "category": "торговое помещение",
+   "lat": 54.727454,
+   "lon": 55.9379593,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 211
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_torgovoe_pomeschenie_112_m_8217163375",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_torgovoe_pomeschenie_112_m_8217163375",
+   "source": "Авито",
+   "avito_id": "8217163375",
+   "address": "село Нагаево, улица Рощинская, 8А",
+   "address_raw": "С. Нагаево, Рощинская ул., 8А",
+   "title": "Сдам торговое помещение, 112 м²",
+   "area": 112.0,
+   "price": 100000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-11-30"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_20_m_8486809036",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_20_m_8486809036",
+   "source": "Авито",
+   "avito_id": "8486809036",
+   "address": "улица Миловская, 9",
+   "address_raw": "Миловская ул., 9",
+   "title": "Торговая площадь, 20 м²",
+   "area": 20.0,
+   "price": 1200,
+   "category": "торговое помещение",
+   "lat": 54.794223,
+   "lon": 55.8459995,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Башкирский агропромышленный колледж",
+    "m": 3211
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   }
  ],
  "skipped": [
@@ -719,6 +1020,86 @@
   {
    "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_65_m_3818937342",
    "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_75_m_na_pervom_etazhe_8121866031",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ostanovka_vhod_v_massiv_perekrestok_84.5_m_8575166908",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/na_perekrestke_ryadom_s_ostanovkoy_85_m_8348451603",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_62_kv_m_gagarina_43_tri_okna_7389345893",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_73.3_m_7593045641",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_pomeschenie_1_etazh_trk_iremel_255.2_m_8516998561",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_50_m_7860915514",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/otlichnoe_pomeschenie_na_bikbaya21_ploschad_62.7_m_8491318021",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/otlichnoe_pomeschenie_na_gagarina_37_s_-_63.1_m_8442280770",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofisnoe_pomeschenie_172.2_kv_m_s_otd_vh_gruppoy_s_ul_1882301990",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_pomeschenie_77.2_m._arendnye_kanikuly_2001214976",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_32_m_8424439609",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_pomeschenie_133_kv.m._po_ul._karla_marksa_8501732773",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_48_m_8428022719",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_43_m_8401357570",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/267_m_na_krasnoy_linii_zhukova_8_ryadom_tutto_b_8024334708",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_20m2_ferina9k2_8455498795",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_7669721612",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_8464123842",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_torgovoe_pomeschenie_90.8_m_8355908929",
+   "reason": "адрес не найден в объявлении"
   }
  ],
  "no_coords": [
@@ -782,6 +1163,57 @@
    "address_raw": "С. Нагаево, Советская ул., 40",
    "title": "Сдам торговое помещение, 125 м²",
    "area": 125.0,
+   "price": 100000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-11-30"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_58_m_v_magazine_pyaterochka_7728004729",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_58_m_v_magazine_pyaterochka_7728004729",
+   "source": "Авито",
+   "avito_id": "7728004729",
+   "address": "село Акбердино, улица Аквалангистов, 2/3",
+   "address_raw": "С. Акбердино, ул. Аквалангистов, 2/3",
+   "title": "Торговая площадь, 58 м² в магазине \"Пятерочка\"",
+   "area": 58.0,
+   "price": 35000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-11-30"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ufa_gvardeyskaya_ulitsa_581_130_m_8387934178",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ufa_gvardeyskaya_ulitsa_581_130_m_8387934178",
+   "source": "Авито",
+   "avito_id": "8387934178",
+   "address": "Гвардейская улица, 58/1, 130 м²",
+   "address_raw": "Уфа, Гвардейская улица, 58/1, 130 м²",
+   "title": "Уфа, Гвардейская улица, 58/1, 130 м²",
+   "area": 130.0,
+   "price": 1300,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-11-30"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_torgovoe_pomeschenie_112_m_8217163375",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_torgovoe_pomeschenie_112_m_8217163375",
+   "source": "Авито",
+   "avito_id": "8217163375",
+   "address": "село Нагаево, улица Рощинская, 8А",
+   "address_raw": "С. Нагаево, Рощинская ул., 8А",
+   "title": "Сдам торговое помещение, 112 м²",
+   "area": 112.0,
    "price": 100000,
    "category": "торговое помещение",
    "lat": null,
