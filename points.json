@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:25:08",
+ "generated_at": "2026-11-30T20:58:52",
  "checked_at": "2026-11-30",
  "source": "Авито",
  "counts": {},
@@ -722,6 +722,356 @@
     "name": "",
     "m": 1000000
    }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_18_m2-80_m2_769457074",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_18_m2-80_m2_769457074",
+   "source": "Авито",
+   "avito_id": "769457074",
+   "address": "улица Коммунистическая, 45/3",
+   "address_raw": "Коммунистическая ул., 45/3",
+   "title": "Офис, 18 м2-80 м2",
+   "area": null,
+   "price": 18000,
+   "category": "торговое помещение",
+   "lat": 54.727679,
+   "lon": 55.9436231,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Уфимский университет науки и технологий",
+    "m": 347
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_svobodnogo_naznacheniya_45.3_m_8523541289",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_svobodnogo_naznacheniya_45.3_m_8523541289",
+   "source": "Авито",
+   "avito_id": "8523541289",
+   "address": "улица Бакалинская, 33/2",
+   "address_raw": "Бакалинская ул., 33/2",
+   "title": "Помещение свободного назначения, 45.3 м²",
+   "area": 45.3,
+   "price": 72000,
+   "category": "помещение свободного назначения",
+   "lat": 54.7166703,
+   "lon": 55.9824639,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Башкирский экономико-юридический техникум",
+    "m": 776
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_pomeschenie_svobodnogo_naznacheniya_30_m_8446520829",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_pomeschenie_svobodnogo_naznacheniya_30_m_8446520829",
+   "source": "Авито",
+   "avito_id": "8446520829",
+   "address": "бульвар Дуванский, 22/1",
+   "address_raw": "Дуванский б-р, 22/1",
+   "title": "Сдам помещение свободного назначения, 30 м²",
+   "area": 30.0,
+   "price": 26500,
+   "category": "помещение свободного назначения",
+   "lat": 54.707215,
+   "lon": 55.9937286,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Институт физической культуры",
+    "m": 249
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomescheniya_pod_magazin_sklad_proizvodstvo_7815003966",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomescheniya_pod_magazin_sklad_proizvodstvo_7815003966",
+   "source": "Авито",
+   "avito_id": "7815003966",
+   "address": "шоссе Индустриальное, 5",
+   "address_raw": "Индустриальное ш., 5",
+   "title": "Помещения под магазин, склад, производство",
+   "area": null,
+   "price": 180,
+   "category": "торговое помещение",
+   "lat": 54.8020476,
+   "lon": 56.088315,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Профессиональный лицей № 52",
+    "m": 1452
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_8424008923",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_8424008923",
+   "source": "Авито",
+   "avito_id": "8424008923",
+   "address": "улица Обская, 18",
+   "address_raw": "Обская ул., 18",
+   "title": "Свободного назначения",
+   "area": null,
+   "price": 35000,
+   "category": "помещение свободного назначения",
+   "lat": 54.7178161,
+   "lon": 55.9981543,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "РГТЭУ (УФ)",
+    "m": 726
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_svobodnogo_naznacheniya_21_m_2368253937",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_svobodnogo_naznacheniya_21_m_2368253937",
+   "source": "Авито",
+   "avito_id": "2368253937",
+   "address": "улица Комсомольская, 148",
+   "address_raw": "Комсомольская ул., 148",
+   "title": "Помещение свободного назначения, 21 м²",
+   "area": 21.0,
+   "price": 21000,
+   "category": "помещение свободного назначения",
+   "lat": 54.7615466,
+   "lon": 56.0223523,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "Уфимский колледж отраслевых технологий",
+    "m": 508
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_pod_proizvodstvo_8295898155",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_pod_proizvodstvo_8295898155",
+   "source": "Авито",
+   "avito_id": "8295898155",
+   "address": "улица Российская, 13",
+   "address_raw": "Российская ул., 13",
+   "title": "Помещение под производство",
+   "area": 0.0,
+   "price": 650,
+   "category": "торговое помещение",
+   "lat": 54.789141,
+   "lon": 56.0415714,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Башкирский колледж архитектуры, строительства и коммунального хозяйства",
+    "m": 464
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_pomeschenie_svobodnogo_naznacheniya_206_m_8473886693",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_pomeschenie_svobodnogo_naznacheniya_206_m_8473886693",
+   "source": "Авито",
+   "avito_id": "8473886693",
+   "address": "улица Центральная, 23",
+   "address_raw": "Центральная ул., 23",
+   "title": "Сдам помещение свободного назначения 206 м²",
+   "area": 206.0,
+   "price": 98000,
+   "category": "помещение свободного назначения",
+   "lat": 54.6940592,
+   "lon": 55.8257776,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Профессиональное училище № 44",
+    "m": 1775
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_66_m_8505116080",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_66_m_8505116080",
+   "source": "Авито",
+   "avito_id": "8505116080",
+   "address": "улица Первомайская, 73",
+   "address_raw": "Первомайская ул., 73",
+   "title": "Свободного назначения, 66 м²",
+   "area": 66.0,
+   "price": 45000,
+   "category": "помещение свободного назначения",
+   "lat": 54.8096608,
+   "lon": 56.1042363,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Училище № 2",
+    "m": 1080
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_196_kv_1_etazh_otdelnyy_vhod_8546791935",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_196_kv_1_etazh_otdelnyy_vhod_8546791935",
+   "source": "Авито",
+   "avito_id": "8546791935",
+   "address": "улица Российская, 9",
+   "address_raw": "Российская ул., 9",
+   "title": "Помещение 19,6 кв, 1 этаж, отдельный вход",
+   "area": null,
+   "price": 28000,
+   "category": "торговое помещение",
+   "lat": 54.7915155,
+   "lon": 56.0426955,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Башкирский колледж архитектуры, строительства и коммунального хозяйства",
+    "m": 319
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/zelenka_207_mpsn_otd.vhod.247_8515256993",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/zelenka_207_mpsn_otd.vhod.247_8515256993",
+   "source": "Авито",
+   "avito_id": "8515256993",
+   "address": "улица Злобина, 2/1",
+   "address_raw": "Уфа, ул. Злобина, 2/1",
+   "title": "Зеленка 207 м²,псн, отд.вход.24/7",
+   "area": 207.0,
+   "price": 90000,
+   "category": "торговое помещение",
+   "lat": 54.716978,
+   "lon": 55.9943583,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Башкирский экономико-юридический техникум",
+    "m": 742
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_194_m_s_potolkami_47_m_4844207016",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_194_m_s_potolkami_47_m_4844207016",
+   "source": "Авито",
+   "avito_id": "4844207016",
+   "address": "шоссе Индустриальное, 7",
+   "address_raw": "Индустриальное ш., 7",
+   "title": "Склад 194 м² с потолками 4,7 м",
+   "area": 194.0,
+   "price": 35521,
+   "category": "помещение свободного назначения",
+   "lat": 54.8068182,
+   "lon": 56.0876939,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Профессиональный лицей № 52",
+    "m": 1023
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/magazin_ofis_v_tsentre_123_m_8508970574",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/magazin_ofis_v_tsentre_123_m_8508970574",
+   "source": "Авито",
+   "avito_id": "8508970574",
+   "address": "улица Бакалинская, 19",
+   "address_raw": "Бакалинская ул., 19",
+   "title": "Магазин, Офис, в центре, 123 м²",
+   "area": 123.0,
+   "price": 90000,
+   "category": "торговое помещение",
+   "lat": 54.7175918,
+   "lon": 55.9909717,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Башкирский экономико-юридический техникум",
+    "m": 592
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_svobodnogo_naznacheniya_38.1_m_1864378292",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_svobodnogo_naznacheniya_38.1_m_1864378292",
+   "source": "Авито",
+   "avito_id": "1864378292",
+   "address": "улица Первомайская, 36",
+   "address_raw": "Первомайская ул., 36",
+   "title": "Помещение свободного назначения, 38.1 м²",
+   "area": 38.1,
+   "price": 57000,
+   "category": "помещение свободного назначения",
+   "lat": 54.8152075,
+   "lon": 56.0821982,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Профессиональный лицей № 52",
+    "m": 487
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   }
  ],
  "skipped": [
@@ -1099,6 +1449,286 @@
   },
   {
    "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_torgovoe_pomeschenie_90.8_m_8355908929",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_28.6_m_8424539306",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_pod_sportsklad_na_parhomenko_1551_7833493038",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_v_tsentre_11_m_8278274795",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_8639456775",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_45_m_na_shkole_mvd_otdelnyy_vhod_8399642113",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_20_m_8197951685",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_8183717027",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_8567490717",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_proizvodstvo_2513766290",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_v_tsentre_bts_vafa_31_m_8411103522",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_8411543597",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_8581262714",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_vozle_rkb_95_m_8482686610",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_7407833759",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/teploe_pomeschenie_310_m_pod_sklad-magazin_ofis_i_4350758615",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_10_m_8254011758",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_78.5_m_7792316116",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_70_m_7677610709",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_8399392765",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_486_m_na_1_etazhe_ufimskoe_shosse_39_7998800951",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_100_m_8395285787",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/proizvodstvo_8562830131",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_71_m_657778963",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/dostup_247_kabinety_ot_44_56_62_70_86_100_8198621346",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_59_m_8504919460",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_na_kavkazskoy_kommunalka_v_tom_chisle_8641594760",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_pod_proizvodstvo_ili_sklad_8161000692",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_16_m_3028783780",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_30_m_1984404032",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_78_m_8471847636",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_8427626429",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_4739603671",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_50_m_8126730940",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_42_m_2391374289",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_45_m_dostup_247_v_tsentre_8372660675",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_v_tsentre_goroda_r-n_firmy_mir_15_m_1279049675",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_svobodnogo_naznacheniya_207m2_8563777192",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_pomescheniya_s_vysokim_trafikom_315_m_8411016979",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_61.17_m_8442639610",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_500_m_8585594575",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_8446620797",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/kabinet_55_m_8553583642",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_15.2_m_7681000513",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/proizvodstvo_7728760458",
+   "category": "производство"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/proizvodstvo_ot_40_m_2102957449",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_15.9_m_v_tsentre_goroda_8485415335",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_90_m_8620949455",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_24.9_m_8461932118",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_8563023248",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/kabinet_v_tsentre247_8396137609",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_83_m_v_magazine_ts_pyaterochka_2641705916",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/obschepit_28_m_8005473043",
+   "category": "производство"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/proizvodstvo_153271_m_8479229353",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/krasnaya_liniya_u_magnita_i_fiks_praysa_tristan_7940905216",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_561_kv._m._mkrn._yarkiy_8412390773",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_8369220938",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_8608230661",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_ili_proizvodstvo_ne_bolshoe_7739321357",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_105_m_445994848",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_26.56_m_8487191137",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_svobodnogo_naznacheniya_pod_tseh_sklad_3894471686",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_14_m_4083366219",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_21.3_m_7943799207",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_pomescheniya_17_m_29_m_55_m_8407333812",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/dostup_247_ofisy_14_16_20_24_30_34_-_210_m_2247071947",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_36_m_7861382291",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_21.7_m_8276453436",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_50_m_8512432042",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_69.1_m_8054298319",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_988m_s_vysokimi_potolkami_8553707502",
    "reason": "адрес не найден в объявлении"
   }
  ],
