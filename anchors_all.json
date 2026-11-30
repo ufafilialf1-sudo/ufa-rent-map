@@ -2338,5 +2338,225 @@
     "verified": false
    }
   ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_55_m_7574021660": {
+  "checked_at": "2026-12-01",
+  "anchors": [
+   {
+    "name": "Чижик",
+    "dist_m": 107,
+    "lat": 54.7720967,
+    "lon": 56.0340845,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Монетка",
+    "dist_m": 138,
+    "lat": 54.7718277,
+    "lon": 56.0342649,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Пятёрочка",
+    "dist_m": 320,
+    "lat": 54.774767,
+    "lon": 56.0297777,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Fix Price",
+    "dist_m": 406,
+    "lat": 54.7764236,
+    "lon": 56.0361369,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Магнит",
+    "dist_m": 469,
+    "lat": 54.7688557,
+    "lon": 56.0346995,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Лента",
+    "dist_m": 1093,
+    "lat": 54.7647064,
+    "lon": 56.0427959,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Перекрёсток",
+    "dist_m": 1129,
+    "lat": 54.7831467,
+    "lon": 56.0320985,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_33.7_m_8576327939": {
+  "checked_at": "2026-12-01",
+  "anchors": [
+   {
+    "name": "Магнит",
+    "dist_m": 43,
+    "lat": 54.7700806,
+    "lon": 56.0754992,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Пятёрочка",
+    "dist_m": 156,
+    "lat": 54.771092,
+    "lon": 56.0741208,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Чижик",
+    "dist_m": 419,
+    "lat": 54.766493,
+    "lon": 56.076256,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Перекрёсток",
+    "dist_m": 445,
+    "lat": 54.7741004,
+    "lon": 56.0780444,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Монетка",
+    "dist_m": 848,
+    "lat": 54.7778903,
+    "lon": 56.0759248,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Лента",
+    "dist_m": 1006,
+    "lat": 54.7776865,
+    "lon": 56.067119,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_4286733601": {
+  "checked_at": "2026-12-01",
+  "anchors": [
+   {
+    "name": "Пятёрочка",
+    "dist_m": 327,
+    "lat": 54.7012638,
+    "lon": 55.8399649,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Чижик",
+    "dist_m": 351,
+    "lat": 54.7060394,
+    "lon": 55.8349621,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Монетка",
+    "dist_m": 425,
+    "lat": 54.7004541,
+    "lon": 55.8307063,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Магнит",
+    "dist_m": 758,
+    "lat": 54.7054206,
+    "lon": 55.846743,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Перекресток",
+    "dist_m": 900,
+    "lat": 54.7109893,
+    "lon": 55.8347534,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_svobodnogo_naznacheniya_52_m_8464574975": {
+  "checked_at": "2026-12-01",
+  "anchors": [
+   {
+    "name": "Магнит",
+    "dist_m": 7,
+    "lat": 54.7177823,
+    "lon": 55.9797779,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Светофор",
+    "dist_m": 117,
+    "lat": 54.7171636,
+    "lon": 55.9784339,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Лента",
+    "dist_m": 273,
+    "lat": 54.7169349,
+    "lon": 55.983835,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Пятёрочка",
+    "dist_m": 582,
+    "lat": 54.7197003,
+    "lon": 55.9883072,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Монетка",
+    "dist_m": 963,
+    "lat": 54.7178737,
+    "lon": 55.9948563,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Ашан",
+    "dist_m": 1371,
+    "lat": 54.7207692,
+    "lon": 56.0005905,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Перекрёсток",
+    "dist_m": 1431,
+    "lat": 54.714235,
+    "lon": 56.001262,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
  }
 }

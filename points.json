@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:28:42",
+ "generated_at": "2026-12-01T01:28:31",
  "checked_at": "2026-12-01",
  "source": "Авито",
  "counts": {},
@@ -1432,6 +1432,157 @@
     "name": "",
     "m": 1000000
    }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_1883_m_krasnaya_liniya_revolyutsionnaya_8422887900",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_1883_m_krasnaya_liniya_revolyutsionnaya_8422887900",
+   "source": "Авито",
+   "avito_id": "8422887900",
+   "address": "Ленинский район, улица Революционная, 32",
+   "address_raw": "Ленинский район, ул. Революционная, 32",
+   "title": "Торговое 188,3 м красная линия революционная",
+   "area": 188.3,
+   "price": 250000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_55_m_7574021660",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_55_m_7574021660",
+   "source": "Авито",
+   "avito_id": "7574021660",
+   "address": "улица Российская, д",
+   "address_raw": "ул. Российская, д",
+   "title": "Торговая площадь, 55 м²",
+   "area": 55.0,
+   "price": 55000,
+   "category": "торговое помещение",
+   "lat": 54.7730381,
+   "lon": 56.0337621,
+   "geo_precision": "street",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимский многопрофильный профессиональный колледж",
+    "m": 498
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_33.7_m_8576327939",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_33.7_m_8576327939",
+   "source": "Авито",
+   "avito_id": "8576327939",
+   "address": "улица Юрия Гагарина, d",
+   "address_raw": "ул. Юрия Гагарина, d",
+   "title": "Торговая площадь, 33.7 м²",
+   "area": 33.7,
+   "price": 45000,
+   "category": "торговое помещение",
+   "lat": 54.7702631,
+   "lon": 56.0760825,
+   "geo_precision": "street",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "ВЭГУ",
+    "m": 393
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_torgovo-ofisnogo_pomescheniya_8387191314",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_torgovo-ofisnogo_pomescheniya_8387191314",
+   "source": "Авито",
+   "avito_id": "8387191314",
+   "address": "Ленинский район, улица Ахметова, д",
+   "address_raw": "Ленинский район, ул. Ахметова, д",
+   "title": "Аренда торгово-офисного помещения",
+   "area": 10.0,
+   "price": 1250,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_4286733601",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_4286733601",
+   "source": "Авито",
+   "avito_id": "4286733601",
+   "address": "улица Правды, 15",
+   "address_raw": "ул. Правды, 15",
+   "title": "Свободного назначения",
+   "area": null,
+   "price": 85000,
+   "category": "помещение свободного назначения",
+   "lat": 54.70292,
+   "lon": 55.8357609,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Профессиональное училище № 44",
+    "m": 1003
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_18.8_m_4261299987",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_18.8_m_4261299987",
+   "source": "Авито",
+   "avito_id": "4261299987",
+   "address": "улица Р. Зорге, 28",
+   "address_raw": "ул. Р. Зорге,28",
+   "title": "Свободного назначения, 18.8 м²",
+   "area": 18.8,
+   "price": 2850,
+   "category": "помещение свободного назначения",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_svobodnogo_naznacheniya_52_m_8464574975",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_svobodnogo_naznacheniya_52_m_8464574975",
+   "source": "Авито",
+   "avito_id": "8464574975",
+   "address": "улица Айская, 22",
+   "address_raw": "Уфа, улица Айская, 22",
+   "title": "Помещение свободного назначения, 52 м²",
+   "area": 52.0,
+   "price": 65000,
+   "category": "помещение свободного назначения",
+   "lat": 54.7178161,
+   "lon": 55.9798608,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Башкирский экономико-юридический техникум",
+    "m": 777
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   }
  ],
  "skipped": [
@@ -2190,6 +2341,158 @@
   {
    "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_37_m_1367864519",
    "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_8534223033",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_833_krasnaya_liniya_s_vitrinami_8567047621",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_na_ayskoy_74_kv_m_trafik_8517472687",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_pomescheniya_s_vysokim_peshehodnym_trafikom_a_i_8334496778",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_pomeschenie_66_m2_na_validi_7673209090",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/uspeyte_snyat_torgovoe_pomeschenie_po_ulitse_ayskoy_pryamo_za_ostanovkoy_8463524274",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/kommercheskoe_pomeschenie_8495195505",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/tsentr_demy._torgovoe_pomeschenie_51_kvm_uhtomskogo_17_8438079943",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_45.9_m_3000327721",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_26_m_8352120420",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_30_m_s_remontom_zhk_umnyy_dom_8445938892",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_7570932230",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_114.1_m_3345644149",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_25_m_2560015076",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/obrazovanieofis16m226m35msalon_krasotyuslugi_4385088997",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_50_m_3533253401",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_torgovoe_pomeschenie_54.5_m_8563020125",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_50_m_7746520046",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_33_m_zaton_krasnaya_liniya_8302180281",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_32.7_m_bayopik_8534231351",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_63_m_8454828813",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_181_m_3496400439",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_151.2_m_8380761894",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_60_m_8320722672",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_83.9_m_8301937764",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_69.7_m_2455220770",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_7939273265",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_24_m_2770048949",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_42.3_m_8543605132",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/magazin_uslugi_ofis_71.4_m_8441015043",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_8543557495",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_torgovoe_pomeschenie_110_m_8544690976",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_39.5_m_8522428779",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pervomayskaya_48_m_8495112102",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_145.5_m_2363592304",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_ili_ofisnoe_pomeschenie_40_m2_na_ayskoy_8609689658",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovo-ofisnoe_pomeschenie_v_tsentre_ufy_190.1_m_3984161280",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_svobodnogo_naznacheniya_4515022202",
+   "reason": "адрес не найден в объявлении"
   }
  ],
  "no_coords": [
@@ -2391,6 +2694,57 @@
    "area": 40.8,
    "price": 99000,
    "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_1883_m_krasnaya_liniya_revolyutsionnaya_8422887900",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_1883_m_krasnaya_liniya_revolyutsionnaya_8422887900",
+   "source": "Авито",
+   "avito_id": "8422887900",
+   "address": "Ленинский район, улица Революционная, 32",
+   "address_raw": "Ленинский район, ул. Революционная, 32",
+   "title": "Торговое 188,3 м красная линия революционная",
+   "area": 188.3,
+   "price": 250000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_torgovo-ofisnogo_pomescheniya_8387191314",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_torgovo-ofisnogo_pomescheniya_8387191314",
+   "source": "Авито",
+   "avito_id": "8387191314",
+   "address": "Ленинский район, улица Ахметова, д",
+   "address_raw": "Ленинский район, ул. Ахметова, д",
+   "title": "Аренда торгово-офисного помещения",
+   "area": 10.0,
+   "price": 1250,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_18.8_m_4261299987",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_18.8_m_4261299987",
+   "source": "Авито",
+   "avito_id": "4261299987",
+   "address": "улица Р. Зорге, 28",
+   "address_raw": "ул. Р. Зорге,28",
+   "title": "Свободного назначения, 18.8 м²",
+   "area": 18.8,
+   "price": 2850,
+   "category": "помещение свободного назначения",
    "lat": null,
    "lon": null,
    "geo_precision": "none",
