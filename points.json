@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T20:58:52",
- "checked_at": "2026-11-30",
+ "generated_at": "2026-12-01T00:28:42",
+ "checked_at": "2026-12-01",
  "source": "Авито",
  "counts": {},
  "points": [
@@ -19,7 +19,7 @@
    "lon": null,
    "geo_precision": "none",
    "status": "actual",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_487_m_ofis_56_m_1_etazh_bashtorg_8544909899",
@@ -36,7 +36,7 @@
    "lon": 56.099268,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Училище № 2",
     "m": 1108
@@ -61,7 +61,7 @@
    "lon": 56.0912934,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Профессиональный лицей № 52",
     "m": 1024
@@ -86,7 +86,7 @@
    "lon": 55.7777384,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Профессиональное училище № 44",
     "m": 3784
@@ -111,7 +111,7 @@
    "lon": 56.099268,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Училище № 2",
     "m": 1108
@@ -136,7 +136,7 @@
    "lon": 56.099268,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Училище № 2",
     "m": 1108
@@ -161,7 +161,7 @@
    "lon": 56.0686857,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Уфимский государственный нефтяной технический университет",
     "m": 1036
@@ -186,7 +186,7 @@
    "lon": 56.099268,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Училище № 2",
     "m": 1108
@@ -211,7 +211,7 @@
    "lon": 55.9795495,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "",
     "m": 1000000
@@ -236,7 +236,7 @@
    "lon": 56.1120339,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "",
     "m": 1000000
@@ -261,7 +261,7 @@
    "lon": null,
    "geo_precision": "none",
    "status": "actual",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_204.2_m_8271956402",
@@ -278,7 +278,7 @@
    "lon": 56.093409,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Училище № 2",
     "m": 1479
@@ -303,7 +303,7 @@
    "lon": 55.9664796,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "",
     "m": 1000000
@@ -328,7 +328,7 @@
    "lon": 55.9896717,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Академия ВЭГУ",
     "m": 567
@@ -353,7 +353,7 @@
    "lon": 56.0394858,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Профессильный лицей № 64",
     "m": 637
@@ -378,7 +378,7 @@
    "lon": null,
    "geo_precision": "none",
    "status": "actual",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_22.4_m_3543440576",
@@ -395,7 +395,7 @@
    "lon": 56.1157404,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "",
     "m": 1000000
@@ -420,7 +420,7 @@
    "lon": null,
    "geo_precision": "none",
    "status": "actual",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_58_m_v_magazine_pyaterochka_7728004729",
@@ -437,7 +437,7 @@
    "lon": null,
    "geo_precision": "none",
    "status": "actual",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/vysokiy_avto_i_peshiy_traffik_parkovka_282.8_m_8495033467",
@@ -454,7 +454,7 @@
    "lon": 56.1094956,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Училище № 2",
     "m": 648
@@ -479,7 +479,7 @@
    "lon": null,
    "geo_precision": "none",
    "status": "actual",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_70_m_na_vezde_k_tts_raduga_8348802574",
@@ -496,7 +496,7 @@
    "lon": 56.0917732,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Училище № 2",
     "m": 1621
@@ -521,7 +521,7 @@
    "lon": 55.9737407,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "",
     "m": 1000000
@@ -546,7 +546,7 @@
    "lon": 56.0914585,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Училище № 2",
     "m": 1636
@@ -571,7 +571,7 @@
    "lon": 55.9737407,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "",
     "m": 1000000
@@ -596,7 +596,7 @@
    "lon": 55.9784058,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "",
     "m": 1000000
@@ -621,7 +621,7 @@
    "lon": 55.9680586,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "",
     "m": 1000000
@@ -646,7 +646,7 @@
    "lon": 56.0910769,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Профессиональный лицей № 155",
     "m": 834
@@ -671,7 +671,7 @@
    "lon": 55.9379593,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "",
     "m": 1000000
@@ -696,7 +696,7 @@
    "lon": null,
    "geo_precision": "none",
    "status": "actual",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_20_m_8486809036",
@@ -713,7 +713,7 @@
    "lon": 55.8459995,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Башкирский агропромышленный колледж",
     "m": 3211
@@ -738,7 +738,7 @@
    "lon": 55.9436231,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Уфимский университет науки и технологий",
     "m": 347
@@ -763,7 +763,7 @@
    "lon": 55.9824639,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Башкирский экономико-юридический техникум",
     "m": 776
@@ -788,7 +788,7 @@
    "lon": 55.9937286,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Институт физической культуры",
     "m": 249
@@ -813,7 +813,7 @@
    "lon": 56.088315,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Профессиональный лицей № 52",
     "m": 1452
@@ -838,7 +838,7 @@
    "lon": 55.9981543,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "РГТЭУ (УФ)",
     "m": 726
@@ -863,7 +863,7 @@
    "lon": 56.0223523,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "",
     "m": 1000000
@@ -888,7 +888,7 @@
    "lon": 56.0415714,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Башкирский колледж архитектуры, строительства и коммунального хозяйства",
     "m": 464
@@ -913,7 +913,7 @@
    "lon": 55.8257776,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Профессиональное училище № 44",
     "m": 1775
@@ -938,7 +938,7 @@
    "lon": 56.1042363,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Училище № 2",
     "m": 1080
@@ -963,7 +963,7 @@
    "lon": 56.0426955,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Башкирский колледж архитектуры, строительства и коммунального хозяйства",
     "m": 319
@@ -988,7 +988,7 @@
    "lon": 55.9943583,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Башкирский экономико-юридический техникум",
     "m": 742
@@ -1013,7 +1013,7 @@
    "lon": 56.0876939,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Профессиональный лицей № 52",
     "m": 1023
@@ -1038,7 +1038,7 @@
    "lon": 55.9909717,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Башкирский экономико-юридический техникум",
     "m": 592
@@ -1063,10 +1063,370 @@
    "lon": 56.0821982,
    "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-01",
    "vuz": {
     "name": "Профессиональный лицей № 52",
     "m": 487
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_pomeschenie_165_kv.m_8347375790",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_pomeschenie_165_kv.m_8347375790",
+   "source": "Авито",
+   "avito_id": "8347375790",
+   "address": "улица Вологодская, 34",
+   "address_raw": "Вологодская ул., 34",
+   "title": "Торговое помещение 16,5 кв.м",
+   "area": null,
+   "price": 23300,
+   "category": "торговое помещение",
+   "lat": 54.810568,
+   "lon": 56.1285736,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Башкирский социально-экономический техникум",
+    "m": 578
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploshad_na_planete_8392439861",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploshad_na_planete_8392439861",
+   "source": "Авито",
+   "avito_id": "8392439861",
+   "address": "Мкрн Планета, улица Энтузиастов, дом",
+   "address_raw": "Мкрн Планета, ул. Энтузиастов, дом",
+   "title": "Торговая плошадь на планете",
+   "area": null,
+   "price": 80000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_33.6_m_764353502",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_33.6_m_764353502",
+   "source": "Авито",
+   "avito_id": "764353502",
+   "address": "улица Ал. Невского 10, общей",
+   "address_raw": "ул. Ал. Невского 10, общей",
+   "title": "Торговая площадь, 33.6 м²",
+   "area": 33.6,
+   "price": 55000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_8140967603",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_8140967603",
+   "source": "Авито",
+   "avito_id": "8140967603",
+   "address": "улица Вологодская, 23",
+   "address_raw": "Вологодская ул., 23",
+   "title": "Торговая площадь",
+   "area": null,
+   "price": 16000,
+   "category": "торговое помещение",
+   "lat": 54.8126329,
+   "lon": 56.1286717,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Башкирский социально-экономический техникум",
+    "m": 789
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_8164369993",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_8164369993",
+   "source": "Авито",
+   "avito_id": "8164369993",
+   "address": "улица Первомайская, 59",
+   "address_raw": "Первомайская ул., 59",
+   "title": "Торговая площадь",
+   "area": null,
+   "price": 55000,
+   "category": "торговое помещение",
+   "lat": 54.811734,
+   "lon": 56.0968378,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Профессиональный лицей № 155",
+    "m": 1071
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_36_m_7912983429",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_36_m_7912983429",
+   "source": "Авито",
+   "avito_id": "7912983429",
+   "address": "село Нагаево, улица Рощинская, 91Б",
+   "address_raw": "С. Нагаево, Рощинская ул., 91Б",
+   "title": "Торговая площадь, 36 м²",
+   "area": 36.0,
+   "price": 30000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_35.3_m_7430425286",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_35.3_m_7430425286",
+   "source": "Авито",
+   "avito_id": "7430425286",
+   "address": "улица Кировоградская, 33",
+   "address_raw": "Кировоградская ул., 33",
+   "title": "Свободного назначения, 35.3 м²",
+   "area": 35.3,
+   "price": 23298,
+   "category": "помещение свободного назначения",
+   "lat": 54.7456908,
+   "lon": 55.9724186,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 743
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovo-skladskoe_pomeschenie_160_kv.m_8607902309",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovo-skladskoe_pomeschenie_160_kv.m_8607902309",
+   "source": "Авито",
+   "avito_id": "8607902309",
+   "address": "шоссе Индустриальное, 26",
+   "address_raw": "Индустриальное ш., 26",
+   "title": "Торгово-складское помещение, 160 кв.м",
+   "area": null,
+   "price": 80000,
+   "category": "торговое помещение",
+   "lat": 54.8055042,
+   "lon": 56.0838905,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Профессиональный лицей № 52",
+    "m": 975
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_66.3_m_4640137001",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_66.3_m_4640137001",
+   "source": "Авито",
+   "avito_id": "4640137001",
+   "address": "улица Айская, 83",
+   "address_raw": "Айская ул., 83",
+   "title": "Торговая площадь, 66.3 м²",
+   "area": 66.3,
+   "price": 125000,
+   "category": "торговое помещение",
+   "lat": 54.7348672,
+   "lon": 55.9799142,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "Общежитие ФА",
+    "m": 133
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_8389348084",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_8389348084",
+   "source": "Авито",
+   "avito_id": "8389348084",
+   "address": "улица Новосибирская, 2/2к1",
+   "address_raw": "Новосибирская ул., 2/2к1",
+   "title": "Свободного назначения",
+   "area": 74.8,
+   "price": 560,
+   "category": "помещение свободного назначения",
+   "lat": 54.7523818,
+   "lon": 55.9750056,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 910
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_pomeschenie_948_m_na_1_etazhe_krasnaya_lin_2549142485",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_pomeschenie_948_m_na_1_etazhe_krasnaya_lin_2549142485",
+   "source": "Авито",
+   "avito_id": "2549142485",
+   "address": "улица Центральная, 23/1",
+   "address_raw": "Центральная ул., 23/1",
+   "title": "Торговое помещение 94,8 м² на 1 этаже, красная лин",
+   "area": 94.8,
+   "price": 70000,
+   "category": "торговое помещение",
+   "lat": 54.7594461,
+   "lon": 55.4867991,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимский техникум железнодорожного транспорта",
+    "m": 22362
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_8549699081",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_8549699081",
+   "source": "Авито",
+   "avito_id": "8549699081",
+   "address": "бульвар Давлеткильдеева, 5",
+   "address_raw": "Бульвар Давлеткильдеева, 5",
+   "title": "Торговая площадь",
+   "area": null,
+   "price": 120000,
+   "category": "торговое помещение",
+   "lat": 54.7655688,
+   "lon": 56.0329198,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимский многопрофильный профессиональный колледж",
+    "m": 568
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_25_m_3492982608",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_25_m_3492982608",
+   "source": "Авито",
+   "avito_id": "3492982608",
+   "address": "улица Революционная, 57",
+   "address_raw": "Революционная ул., 57",
+   "title": "Торговая площадь, 25 м²",
+   "area": 25.0,
+   "price": 47000,
+   "category": "торговое помещение",
+   "lat": 54.7354149,
+   "lon": 55.9564827,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимский авиационный техникум",
+    "m": 368
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_60.02_m_8484229620",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_60.02_m_8484229620",
+   "source": "Авито",
+   "avito_id": "8484229620",
+   "address": "коммерческая недвижимость",
+   "address_raw": "Уфа коммерческая недвижимость",
+   "title": "Торговая площадь, 60.02 м²",
+   "area": 60.02,
+   "price": 50000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_40.8_m_3607258076",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_40.8_m_3607258076",
+   "source": "Авито",
+   "avito_id": "3607258076",
+   "address": "улица Пр. Октября, д",
+   "address_raw": "ул. Пр. Октября, д",
+   "title": "Торговая площадь, 40.8 м²",
+   "area": 40.8,
+   "price": 99000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_53.6_m_8478262259",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_53.6_m_8478262259",
+   "source": "Авито",
+   "avito_id": "8478262259",
+   "address": "улица Акварельная, 8",
+   "address_raw": "Акварельная ул., 8",
+   "title": "Свободного назначения, 53.6 м²",
+   "area": 53.6,
+   "price": 1200,
+   "category": "помещение свободного назначения",
+   "lat": 54.6936346,
+   "lon": 55.8567889,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Профессиональное училище № 44",
+    "m": 2683
    },
    "dorm": {
     "name": "",
@@ -1730,6 +2090,106 @@
   {
    "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_988m_s_vysokimi_potolkami_8553707502",
    "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_400_m_8465451324",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_35_m_7907936895",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_s_otdelnym_vhodom_36_m_8439314567",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_ofisnoe_pomeschenie_126_m_s_ovg_1090800790",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_8061657802",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_8514723213",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_43_m_7911171449",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_42.6_m_8357859848",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_60_m_8440702252",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_8089377466",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_32.7_m_3972330599",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_18_m_8589062711",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_25_m_4199298283",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovo-ofisnoe_pomeschenie_1009_m2_8576394074",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_500_m_8359678020",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/bulvar_tuhvata_yanabi_d._321_24.1_m2_4938021332",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_na_pervoy_linii_mendeleeva_397_kv.m_8348049453",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_77.6_m_8505787968",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_20_m_8058735478",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_40_m_4478583003",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_75_m_1688812958",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_m_8022685532",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_ofis_magazin_7655832125",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_pomeschenie_na_iskre_30_m_8485373947",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_37_m_1367864519",
+   "reason": "адрес не найден в объявлении"
   }
  ],
  "no_coords": [
@@ -1748,7 +2208,7 @@
    "lon": null,
    "geo_precision": "none",
    "status": "actual",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_510_m_2211338392",
@@ -1765,7 +2225,7 @@
    "lon": null,
    "geo_precision": "none",
    "status": "actual",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_pomeschenie_svobodnogo_naznacheniya_600_m_3850399711",
@@ -1782,7 +2242,7 @@
    "lon": null,
    "geo_precision": "none",
    "status": "actual",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_torgovoe_pomeschenie_125_m_8201459430",
@@ -1799,7 +2259,7 @@
    "lon": null,
    "geo_precision": "none",
    "status": "actual",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_58_m_v_magazine_pyaterochka_7728004729",
@@ -1816,7 +2276,7 @@
    "lon": null,
    "geo_precision": "none",
    "status": "actual",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ufa_gvardeyskaya_ulitsa_581_130_m_8387934178",
@@ -1833,7 +2293,7 @@
    "lon": null,
    "geo_precision": "none",
    "status": "actual",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_torgovoe_pomeschenie_112_m_8217163375",
@@ -1850,7 +2310,92 @@
    "lon": null,
    "geo_precision": "none",
    "status": "actual",
-   "checked_at": "2026-11-30"
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploshad_na_planete_8392439861",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploshad_na_planete_8392439861",
+   "source": "Авито",
+   "avito_id": "8392439861",
+   "address": "Мкрн Планета, улица Энтузиастов, дом",
+   "address_raw": "Мкрн Планета, ул. Энтузиастов, дом",
+   "title": "Торговая плошадь на планете",
+   "area": null,
+   "price": 80000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_33.6_m_764353502",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_33.6_m_764353502",
+   "source": "Авито",
+   "avito_id": "764353502",
+   "address": "улица Ал. Невского 10, общей",
+   "address_raw": "ул. Ал. Невского 10, общей",
+   "title": "Торговая площадь, 33.6 м²",
+   "area": 33.6,
+   "price": 55000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_36_m_7912983429",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_36_m_7912983429",
+   "source": "Авито",
+   "avito_id": "7912983429",
+   "address": "село Нагаево, улица Рощинская, 91Б",
+   "address_raw": "С. Нагаево, Рощинская ул., 91Б",
+   "title": "Торговая площадь, 36 м²",
+   "area": 36.0,
+   "price": 30000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_60.02_m_8484229620",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_60.02_m_8484229620",
+   "source": "Авито",
+   "avito_id": "8484229620",
+   "address": "коммерческая недвижимость",
+   "address_raw": "Уфа коммерческая недвижимость",
+   "title": "Торговая площадь, 60.02 м²",
+   "area": 60.02,
+   "price": 50000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_40.8_m_3607258076",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_40.8_m_3607258076",
+   "source": "Авито",
+   "avito_id": "3607258076",
+   "address": "улица Пр. Октября, д",
+   "address_raw": "ул. Пр. Октября, д",
+   "title": "Торговая площадь, 40.8 м²",
+   "area": 40.8,
+   "price": 99000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
   }
  ]
 }
