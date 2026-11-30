@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:28:43",
+ "generated_at": "2026-12-01T03:28:37",
  "checked_at": "2026-12-01",
  "source": "Авито",
  "counts": {},
@@ -1908,6 +1908,248 @@
     "name": "",
     "m": 1000000
    }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_8430764545",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_8430764545",
+   "source": "Авито",
+   "avito_id": "8430764545",
+   "address": "улица Зеленогорская, 17",
+   "address_raw": "Зеленогорская ул., 17",
+   "title": "Свободного назначения",
+   "area": null,
+   "price": 20000,
+   "category": "помещение свободного назначения",
+   "lat": 54.7779209,
+   "lon": 56.0470663,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 628
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_18_m_8563269145",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_18_m_8563269145",
+   "source": "Авито",
+   "avito_id": "8563269145",
+   "address": "улица Коммунистическая, 22/1",
+   "address_raw": "Коммунистическая ул., 22/1",
+   "title": "Свободного назначения, 18 м²",
+   "area": 18.0,
+   "price": 24000,
+   "category": "помещение свободного назначения",
+   "lat": 54.7278435,
+   "lon": 55.9323511,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "Общежитие №4 БГПУ им.Акмуллы",
+    "m": 43
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_224_m_8134083283",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_224_m_8134083283",
+   "source": "Авито",
+   "avito_id": "8134083283",
+   "address": "улица Российская, 47",
+   "address_raw": "Российская ул., 47",
+   "title": "Свободного назначения, 224 м²",
+   "area": 224.0,
+   "price": 142000,
+   "category": "помещение свободного назначения",
+   "lat": 54.7765375,
+   "lon": 56.0374109,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимский многопрофильный профессиональный колледж",
+    "m": 944
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_35_m_7540673093",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_35_m_7540673093",
+   "source": "Авито",
+   "avito_id": "7540673093",
+   "address": "село Нагаево, улица Рощинская, 11",
+   "address_raw": "С. Нагаево, Рощинская ул., 11",
+   "title": "Свободного назначения, 35 м²",
+   "area": 35.0,
+   "price": 1000,
+   "category": "помещение свободного назначения",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_106.9_m_8121855228",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_106.9_m_8121855228",
+   "source": "Авито",
+   "avito_id": "8121855228",
+   "address": "шоссе Индустриальное, 36",
+   "address_raw": "Индустриальное ш., 36",
+   "title": "Свободного назначения, 106.9 м²",
+   "area": 106.9,
+   "price": 71730,
+   "category": "помещение свободного назначения",
+   "lat": 54.8042996,
+   "lon": 56.093409,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Училище № 2",
+    "m": 1479
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_47_m_3584258852",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_47_m_3584258852",
+   "source": "Авито",
+   "avito_id": "3584258852",
+   "address": "улица Кавказская, 6/8",
+   "address_raw": "Кавказская ул., 6/8",
+   "title": "Свободного назначения, 47 м²",
+   "area": 47.0,
+   "price": 29900,
+   "category": "помещение свободного назначения",
+   "lat": 54.7033798,
+   "lon": 55.9773987,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Институт физической культуры",
+    "m": 1186
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/psn_42.9_m_pod_pvz_salon_ofis_8208263216",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/psn_42.9_m_pod_pvz_salon_ofis_8208263216",
+   "source": "Авито",
+   "avito_id": "8208263216",
+   "address": "улица Акварельная, 12",
+   "address_raw": "Акварельная ул., 12",
+   "title": "ПСН, 42.9 м² под пвз, салон, офис",
+   "area": 42.9,
+   "price": 1200,
+   "category": "торговое помещение",
+   "lat": 54.6933712,
+   "lon": 55.8582996,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Профессиональное училище № 44",
+    "m": 2774
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_320_m_8463759080",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_320_m_8463759080",
+   "source": "Авито",
+   "avito_id": "8463759080",
+   "address": "улица Винницкая, 85",
+   "address_raw": "Винницкая ул., 85",
+   "title": "Свободного назначения, 320 м²",
+   "area": 320.0,
+   "price": 165000,
+   "category": "помещение свободного назначения",
+   "lat": 54.8081252,
+   "lon": 56.1379885,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Башкирский социально-экономический техникум",
+    "m": 918
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_62.2_m_8446556750",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_62.2_m_8446556750",
+   "source": "Авито",
+   "avito_id": "8446556750",
+   "address": "улица Коммунистическая, 22/1",
+   "address_raw": "Коммунистическая ул., 22/1",
+   "title": "Свободного назначения, 62.2 м²",
+   "area": 62.2,
+   "price": 110000,
+   "category": "помещение свободного назначения",
+   "lat": 54.7278435,
+   "lon": 55.9323511,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "Общежитие №4 БГПУ им.Акмуллы",
+    "m": 43
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_svobodnogo_naznacheniya_8339006276",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_svobodnogo_naznacheniya_8339006276",
+   "source": "Авито",
+   "avito_id": "8339006276",
+   "address": "улица Вологодская, 34",
+   "address_raw": "Вологодская ул., 34",
+   "title": "Помещение свободного назначения",
+   "area": null,
+   "price": 17000,
+   "category": "помещение свободного назначения",
+   "lat": 54.810568,
+   "lon": 56.1285736,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Башкирский социально-экономический техникум",
+    "m": 578
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   }
  ],
  "skipped": [
@@ -2942,6 +3184,46 @@
   {
    "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_ofis_200_m_8052479289",
    "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_2000_m_8228466785",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/proizvodstvenno-skladskoe_pomeschenie_917_m_7875260834",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_30.1_m_4185624703",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdaetsya_kabinet_2942495904",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_34_m_2045595973",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_80_m_8549169444",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_51_m_2350276712",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_10-140_m_8403064786",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_26.4_m_2310968881",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_9.5_m_8477082205",
+   "reason": "адрес не найден в объявлении"
   }
  ],
  "no_coords": [
@@ -3193,6 +3475,23 @@
    "title": "Свободного назначения, 18.8 м²",
    "area": 18.8,
    "price": 2850,
+   "category": "помещение свободного назначения",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_35_m_7540673093",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_35_m_7540673093",
+   "source": "Авито",
+   "avito_id": "7540673093",
+   "address": "село Нагаево, улица Рощинская, 11",
+   "address_raw": "С. Нагаево, Рощинская ул., 11",
+   "title": "Свободного назначения, 35 м²",
+   "area": 35.0,
+   "price": 1000,
    "category": "помещение свободного назначения",
    "lat": null,
    "lon": null,
