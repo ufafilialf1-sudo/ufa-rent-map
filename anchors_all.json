@@ -302,5 +302,299 @@
     "verified": false
    }
   ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_100_m_8424503928": {
+  "checked_at": "2026-11-30",
+  "anchors": [
+   {
+    "name": "Пятёрочка",
+    "dist_m": 1101,
+    "lat": 54.8216614,
+    "lon": 56.1059707,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Магнит",
+    "dist_m": 1428,
+    "lat": 54.8201145,
+    "lon": 56.1240596,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_204.2_m_8271956402": {
+  "checked_at": "2026-11-30",
+  "anchors": [
+   {
+    "name": "Магнит",
+    "dist_m": 739,
+    "lat": 54.8099738,
+    "lon": 56.0994085,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Пятёрочка",
+    "dist_m": 762,
+    "lat": 54.8103684,
+    "lon": 56.0989462,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Fix Price",
+    "dist_m": 866,
+    "lat": 54.8106409,
+    "lon": 56.1012431,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Монетка",
+    "dist_m": 991,
+    "lat": 54.8053714,
+    "lon": 56.108755,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Чижик",
+    "dist_m": 1348,
+    "lat": 54.8025339,
+    "lon": 56.1142212,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_8057585097": {
+  "checked_at": "2026-11-30",
+  "anchors": [
+   {
+    "name": "Магнит",
+    "dist_m": 70,
+    "lat": 54.7330718,
+    "lon": 55.9675064,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Пятёрочка",
+    "dist_m": 75,
+    "lat": 54.7330492,
+    "lon": 55.967592,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Монетка",
+    "dist_m": 177,
+    "lat": 54.732784,
+    "lon": 55.9692308,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Перекресток",
+    "dist_m": 542,
+    "lat": 54.7343592,
+    "lon": 55.9584522,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Fix Price",
+    "dist_m": 678,
+    "lat": 54.7358691,
+    "lon": 55.9573053,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Лента",
+    "dist_m": 872,
+    "lat": 54.7405891,
+    "lon": 55.968646,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_8417852294": {
+  "checked_at": "2026-11-30",
+  "anchors": [
+   {
+    "name": "Пятёрочка",
+    "dist_m": 74,
+    "lat": 54.6963805,
+    "lon": 55.9905504,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Магнит",
+    "dist_m": 217,
+    "lat": 54.6977378,
+    "lon": 55.9910081,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Магнит у Дома",
+    "dist_m": 279,
+    "lat": 54.698339,
+    "lon": 55.9909924,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Монетка",
+    "dist_m": 433,
+    "lat": 54.6968759,
+    "lon": 55.996213,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Перекрёсток",
+    "dist_m": 1458,
+    "lat": 54.707686,
+    "lon": 55.99978,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_pomeschenie_svobodnogo_naznacheniya_23.1_m_8516126860": {
+  "checked_at": "2026-11-30",
+  "anchors": [
+   {
+    "name": "Пятёрочка",
+    "dist_m": 49,
+    "lat": 54.7845022,
+    "lon": 56.0393609,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Магнит",
+    "dist_m": 424,
+    "lat": 54.7845169,
+    "lon": 56.0329175,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Перекрёсток",
+    "dist_m": 485,
+    "lat": 54.7831467,
+    "lon": 56.0320985,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Красное&Белое",
+    "dist_m": 520,
+    "lat": 54.7882671,
+    "lon": 56.0359047,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Fix Price",
+    "dist_m": 877,
+    "lat": 54.7764236,
+    "lon": 56.0361369,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Монетка",
+    "dist_m": 894,
+    "lat": 54.7916509,
+    "lon": 56.0441437,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Теремок",
+    "dist_m": 1093,
+    "lat": 54.7938128,
+    "lon": 56.0372069,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Чижик",
+    "dist_m": 1375,
+    "lat": 54.7720967,
+    "lon": 56.0340845,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_22.4_m_3543440576": {
+  "checked_at": "2026-11-30",
+  "anchors": [
+   {
+    "name": "Магнит",
+    "dist_m": 273,
+    "lat": 54.7797788,
+    "lon": 56.1144473,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Пятёрочка",
+    "dist_m": 324,
+    "lat": 54.7798085,
+    "lon": 56.112814,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Перекрёсток",
+    "dist_m": 386,
+    "lat": 54.7808807,
+    "lon": 56.1149582,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Монетка",
+    "dist_m": 628,
+    "lat": 54.7806605,
+    "lon": 56.1237746,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Чижик",
+    "dist_m": 829,
+    "lat": 54.7837625,
+    "lon": 56.1225817,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Fix Price",
+    "dist_m": 865,
+    "lat": 54.7837104,
+    "lon": 56.1237249,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Лента",
+    "dist_m": 1121,
+    "lat": 54.7784646,
+    "lon": 56.1331318,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
  }
 }

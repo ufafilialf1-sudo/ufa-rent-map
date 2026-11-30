@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:03:14",
+ "generated_at": "2026-11-30T19:12:04",
  "checked_at": "2026-11-30",
  "source": "Авито",
  "counts": {},
@@ -220,6 +220,207 @@
     "name": "",
     "m": 492
    }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_100_m_8424503928",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_100_m_8424503928",
+   "source": "Авито",
+   "avito_id": "8424503928",
+   "address": "улица Путейская, 29",
+   "address_raw": "Путейская ул., 29",
+   "title": "Свободного назначения, 100 м²",
+   "area": 100.0,
+   "price": 25000,
+   "category": "помещение свободного назначения",
+   "lat": 54.8309292,
+   "lon": 56.1120339,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 1557
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_510_m_2211338392",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_510_m_2211338392",
+   "source": "Авито",
+   "avito_id": "2211338392",
+   "address": "деревня Мармылево, улица Сосновая, 2",
+   "address_raw": "Д. Мармылево, Сосновая ул., 2",
+   "title": "Свободного назначения, 510 м²",
+   "area": 510.0,
+   "price": 750,
+   "category": "помещение свободного назначения",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-11-30"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_204.2_m_8271956402",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_204.2_m_8271956402",
+   "source": "Авито",
+   "avito_id": "8271956402",
+   "address": "шоссе Индустриальное, 36",
+   "address_raw": "Индустриальное ш., 36",
+   "title": "Свободного назначения, 204.2 м²",
+   "area": 204.2,
+   "price": 112310,
+   "category": "помещение свободного назначения",
+   "lat": 54.8042996,
+   "lon": 56.093409,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Училище № 2",
+    "m": 1479
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_8057585097",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_8057585097",
+   "source": "Авито",
+   "avito_id": "8057585097",
+   "address": "улица Кустарная, 35/37",
+   "address_raw": "Кустарная ул., 35/37",
+   "title": "Свободного назначения",
+   "area": null,
+   "price": 27000,
+   "category": "помещение свободного назначения",
+   "lat": 54.7328508,
+   "lon": 55.9664796,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 266
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_8417852294",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_8417852294",
+   "source": "Авито",
+   "avito_id": "8417852294",
+   "address": "улица Армавирская, 9/1",
+   "address_raw": "Армавирская ул., 9/1",
+   "title": "Свободного назначения",
+   "area": null,
+   "price": 1000,
+   "category": "помещение свободного назначения",
+   "lat": 54.6959476,
+   "lon": 55.9896717,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Академия ВЭГУ",
+    "m": 567
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_pomeschenie_svobodnogo_naznacheniya_23.1_m_8516126860",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_pomeschenie_svobodnogo_naznacheniya_23.1_m_8516126860",
+   "source": "Авито",
+   "avito_id": "8516126860",
+   "address": "улица Российская, 25",
+   "address_raw": "Российская ул., 25",
+   "title": "Сдам помещение свободного назначения, 23.1 м²",
+   "area": 23.1,
+   "price": 20000,
+   "category": "помещение свободного назначения",
+   "lat": 54.7840681,
+   "lon": 56.0394858,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "Профессильный лицей № 64",
+    "m": 637
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_pomeschenie_svobodnogo_naznacheniya_600_m_3850399711",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_pomeschenie_svobodnogo_naznacheniya_600_m_3850399711",
+   "source": "Авито",
+   "avito_id": "3850399711",
+   "address": "село Черкассы, улица Победы, 2",
+   "address_raw": "С. Черкассы, ул. Победы, 2",
+   "title": "Сдам помещение свободного назначения, 600 м²",
+   "area": 600.0,
+   "price": 160000,
+   "category": "помещение свободного назначения",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-11-30"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_22.4_m_3543440576",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_22.4_m_3543440576",
+   "source": "Авито",
+   "avito_id": "3543440576",
+   "address": "улица Транспортная, 34/4",
+   "address_raw": "Транспортная ул., 34/4",
+   "title": "Торговая площадь, 22.4 м²",
+   "area": 22.4,
+   "price": 1555,
+   "category": "торговое помещение",
+   "lat": 54.7774353,
+   "lon": 56.1157404,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-11-30",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 1489
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_torgovoe_pomeschenie_125_m_8201459430",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_torgovoe_pomeschenie_125_m_8201459430",
+   "source": "Авито",
+   "avito_id": "8201459430",
+   "address": "село Нагаево, улица Советская, 40",
+   "address_raw": "С. Нагаево, Советская ул., 40",
+   "title": "Сдам торговое помещение, 125 м²",
+   "area": 125.0,
+   "price": 100000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-11-30"
   }
  ],
  "skipped": [
@@ -386,6 +587,138 @@
   {
    "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_s_svobodnoy_planirovkoy_374_m_8440816773",
    "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdayutsya_ofisnye_pomescheniya_ot_10m2_do_200m2_8035574062",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofisnoe_pomeschenie_15_m_877330056",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_164.7_m_8121575672",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_105.8_m_v_delovoy_chasti_goroda_8517503734",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_89_m_8081406788",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_vozle_trk_merkuriy_22_m_4096125580",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_ofisnoe_pomeschenie_210_m_8349728617",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_8486622725",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_15.4_mrabochee_prostranstvo_dlya_vashey_komandy_8517023455",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_18_m_v_biznes-tsentre_klassa_a_8485966825",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_36_m_8488981320",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_32_m_8277154841",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/premialnoe_pomeschenie_1525_m_v_tsentre_aristokrat_8546236211",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/morozilnaya_kamera_290_m_8294477670",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/tsentr_krasnaya_liniya_vysokiy_trafik_8639136150",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_8546405894",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_ofisnoe_pomeschenie_65_m_8443399715",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/avtoservis_50_m_1954977393",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/otlichnyy_sklad_v_tsentre_s_pandusom_107_m_8527379015",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_6_m_7538607750",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_8523067728",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_sklad_ofis_magazin_36_m-_330_kv_m_8522880985",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomescheniya_v_arendu_v_avtoservise_3439280950",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_200_m_8434337896",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/proizvodstvo_8424567211",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_97_m_8486251929",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_15_m_8381799114",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_s_novym_oknom_rehau_2h2m_7795747577",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_ryadom_s_universitetom_56.8_m_8515912830",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_v_tsentre_8607056436",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_174.2_m_7854714708",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_pomeschenie_107m_8238657902",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_65_m_3818937342",
+   "reason": "адрес не найден в объявлении"
   }
  ],
  "no_coords": [
@@ -400,6 +733,57 @@
    "area": 200.0,
    "price": 90000,
    "category": "помещение свободного назначения",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-11-30"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_510_m_2211338392",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_510_m_2211338392",
+   "source": "Авито",
+   "avito_id": "2211338392",
+   "address": "деревня Мармылево, улица Сосновая, 2",
+   "address_raw": "Д. Мармылево, Сосновая ул., 2",
+   "title": "Свободного назначения, 510 м²",
+   "area": 510.0,
+   "price": 750,
+   "category": "помещение свободного назначения",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-11-30"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_pomeschenie_svobodnogo_naznacheniya_600_m_3850399711",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_pomeschenie_svobodnogo_naznacheniya_600_m_3850399711",
+   "source": "Авито",
+   "avito_id": "3850399711",
+   "address": "село Черкассы, улица Победы, 2",
+   "address_raw": "С. Черкассы, ул. Победы, 2",
+   "title": "Сдам помещение свободного назначения, 600 м²",
+   "area": 600.0,
+   "price": 160000,
+   "category": "помещение свободного назначения",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-11-30"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_torgovoe_pomeschenie_125_m_8201459430",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_torgovoe_pomeschenie_125_m_8201459430",
+   "source": "Авито",
+   "avito_id": "8201459430",
+   "address": "село Нагаево, улица Советская, 40",
+   "address_raw": "С. Нагаево, Советская ул., 40",
+   "title": "Сдам торговое помещение, 125 м²",
+   "area": 125.0,
+   "price": 100000,
+   "category": "торговое помещение",
    "lat": null,
    "lon": null,
    "geo_precision": "none",
