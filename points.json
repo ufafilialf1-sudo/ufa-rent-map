@@ -6205,8 +6205,8 @@
    "floor": "1 этаж из 18",
    "category": "помещение свободного назначения",
    "district": "Советский район",
-   "lat": 54.720777,
-   "lon": 55.985284,
+   "lat": 54.7152968,
+   "lon": 55.9969694,
    "geo_precision": "building",
    "priority": "orange",
    "pros": [
@@ -6234,7 +6234,8 @@
    "published": "19 ноября 2026",
    "checked_at": "2026-11-22",
    "status": "unavailable",
-   "photo": null
+   "photo": null,
+   "coords_note": "исправлено 30.11.2026: расхождение 967 м с картой"
   },
   {
    "id": "https://realty.yandex.ru/offer/4012030126258866919/",
@@ -7345,8 +7346,8 @@
    "floor": "",
    "category": "помещение свободного назначения",
    "district": "Октябрьский район",
-   "lat": 54.75986,
-   "lon": 56.004365,
+   "lat": 54.7425903,
+   "lon": 55.9890925,
    "geo_precision": "building",
    "priority": "green",
    "pros": [],
@@ -7374,7 +7375,8 @@
    "published": "19 ноября 2026",
    "checked_at": "2026-11-22",
    "status": "unavailable",
-   "photo": null
+   "photo": null,
+   "coords_note": "исправлено 30.11.2026: расхождение 2156 м с картой"
   },
   {
    "id": "https://realty.yandex.ru/offer/3964464448156330980/",
@@ -8482,7 +8484,8 @@
    "published": "25 сентября 2026",
    "checked_at": "2026-11-22",
    "status": "unavailable",
-   "photo": null
+   "photo": null,
+   "coords_note": "координаты требуют ручной проверки: геокодер вернул точку за пределами Уфы"
   },
   {
    "id": "https://realty.yandex.ru/offer/3964464448157404364/",
