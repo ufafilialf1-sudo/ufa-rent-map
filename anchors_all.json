@@ -10339,5 +10339,140 @@
     "verified": false
    }
   ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_8173326707": {
+  "checked_at": "2026-12-01",
+  "anchors": [
+   {
+    "name": "Пятёрочка",
+    "dist_m": 89,
+    "lat": 54.8119265,
+    "lon": 56.128022,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Магнит",
+    "dist_m": 121,
+    "lat": 54.8115773,
+    "lon": 56.1282383,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Апельсин",
+    "dist_m": 228,
+    "lat": 54.8140118,
+    "lon": 56.1313114,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Чижик",
+    "dist_m": 515,
+    "lat": 54.808279,
+    "lon": 56.1259088,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Красное&Белое",
+    "dist_m": 603,
+    "lat": 54.81777,
+    "lon": 56.1256589,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_pomeschenie_208_m_s_arendatorami_ufa_8320292363": {
+  "checked_at": "2026-12-01",
+  "anchors": [
+   {
+    "name": "Пятёрочка",
+    "dist_m": 67,
+    "lat": 54.7954696,
+    "lon": 56.033814,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Магнит",
+    "dist_m": 188,
+    "lat": 54.7946361,
+    "lon": 56.0353048,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Теремок",
+    "dist_m": 335,
+    "lat": 54.7938128,
+    "lon": 56.0372069,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Монетка",
+    "dist_m": 828,
+    "lat": 54.7916509,
+    "lon": 56.0441437,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Красное&Белое",
+    "dist_m": 878,
+    "lat": 54.7882671,
+    "lon": 56.0359047,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Перекрёсток",
+    "dist_m": 1440,
+    "lat": 54.7831467,
+    "lon": 56.0320985,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/mnogofunktsionalnoe_pomeschenie_107_m_zaton_8553929259": {
+  "checked_at": "2026-12-01",
+  "anchors": [
+   {
+    "name": "Пятёрочка",
+    "dist_m": 338,
+    "lat": 54.7900679,
+    "lon": 55.8793305,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Красное&Белое",
+    "dist_m": 1225,
+    "lat": 54.7952739,
+    "lon": 55.8688438,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Магнит",
+    "dist_m": 1308,
+    "lat": 54.7943654,
+    "lon": 55.8660123,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Продсклад Победа",
+    "dist_m": 1386,
+    "lat": 54.799412,
+    "lon": 55.874627,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
  }
 }
