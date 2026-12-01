@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:28:53",
+ "generated_at": "2026-12-01T12:29:31",
  "checked_at": "2026-12-01",
  "source": "Авито",
  "counts": {},
@@ -3797,6 +3797,240 @@
     "name": "",
     "m": 1000000
    }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kvartiry/3-k._kvartira_64_m_89_et._8039908075",
+   "url": "https://www.avito.ru/ufa/kvartiry/3-k._kvartira_64_m_89_et._8039908075",
+   "source": "Авито",
+   "avito_id": "8039908075",
+   "address": "улица Набережная реки Уфы, д",
+   "address_raw": "ул. Набережная реки Уфы, д",
+   "title": "3-к. квартира, 64 м², 8/9 эт.",
+   "area": 64.0,
+   "price": 33000,
+   "category": "торговое помещение",
+   "lat": 54.7839479,
+   "lon": 56.0770304,
+   "geo_precision": "street",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "ВЭГУ",
+    "m": 1493
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kvartiry/2-k._kvartira_418_m_15_et._8537332753",
+   "url": "https://www.avito.ru/ufa/kvartiry/2-k._kvartira_418_m_15_et._8537332753",
+   "source": "Авито",
+   "avito_id": "8537332753",
+   "address": "улица Российская, 78/1",
+   "address_raw": "Российская ул., 78/1",
+   "title": "2-к. квартира, 41,8 м², 1/5 эт.",
+   "area": 41.8,
+   "price": 27500,
+   "category": "торговое помещение",
+   "lat": 54.7802131,
+   "lon": 56.0349142,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 1010
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kvartiry/1-k._kvartira_33_m_49_et._8442469549",
+   "url": "https://www.avito.ru/ufa/kvartiry/1-k._kvartira_33_m_49_et._8442469549",
+   "source": "Авито",
+   "avito_id": "8442469549",
+   "address": "улица Российская, 161/2",
+   "address_raw": "Российская ул., 161/2",
+   "title": "1-к. квартира, 33 м², 4/9 эт.",
+   "area": 33.0,
+   "price": 20000,
+   "category": "торговое помещение",
+   "lat": 54.7711239,
+   "lon": 56.0365393,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимский многопрофильный профессиональный колледж",
+    "m": 551
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/doma_dachi_kottedzhi/dom_120_m_na_uchastke_73_sot._8512627737",
+   "url": "https://www.avito.ru/ufa/doma_dachi_kottedzhi/dom_120_m_na_uchastke_73_sot._8512627737",
+   "source": "Авито",
+   "avito_id": "8512627737",
+   "address": "село Нагаево, улица Янтарная, 64",
+   "address_raw": "С. Нагаево, Янтарная ул., 64",
+   "title": "Дом 120 м² на участке 7,3 сот.",
+   "area": 120.0,
+   "price": 42000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kvartiry/2-k._kvartira_50_m_29_et._8576564048",
+   "url": "https://www.avito.ru/ufa/kvartiry/2-k._kvartira_50_m_29_et._8576564048",
+   "source": "Авито",
+   "avito_id": "8576564048",
+   "address": "улица Комсомольская, 149/1",
+   "address_raw": "Комсомольская ул., 149/1",
+   "title": "2-к. квартира, 50 м², 2/9 эт.",
+   "area": 50.0,
+   "price": 25000,
+   "category": "торговое помещение",
+   "lat": 54.7619891,
+   "lon": 56.0191369,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "Уфимский колледж отраслевых технологий",
+    "m": 352
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_v_bulgakovo_7769050655",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_v_bulgakovo_7769050655",
+   "source": "Авито",
+   "avito_id": "7769050655",
+   "address": "село Булгаково, улица Свободы, 7",
+   "address_raw": "С. Булгаково, ул. Свободы, 7",
+   "title": "Аренда в Булгаково",
+   "area": null,
+   "price": 53000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kvartiry/1-k._kvartira_42_m_1014_et._8465315238",
+   "url": "https://www.avito.ru/ufa/kvartiry/1-k._kvartira_42_m_1014_et._8465315238",
+   "source": "Авито",
+   "avito_id": "8465315238",
+   "address": "улица Новомостовая, 8",
+   "address_raw": "Новомостовая ул., 8",
+   "title": "1-к. квартира, 42 м², 10/14 эт.",
+   "area": 42.0,
+   "price": 37000,
+   "category": "торговое помещение",
+   "lat": 54.7174045,
+   "lon": 55.9540346,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимское училище искусств",
+    "m": 306
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kvartiry/1-k._kvartira_418_m_1727_et._2372652938",
+   "url": "https://www.avito.ru/ufa/kvartiry/1-k._kvartira_418_m_1727_et._2372652938",
+   "source": "Авито",
+   "avito_id": "2372652938",
+   "address": "улица Заводская, 15/3",
+   "address_raw": "Заводская ул., 15/3",
+   "title": "1-к. квартира, 41,8 м², 17/27 эт.",
+   "area": 41.8,
+   "price": 35000,
+   "category": "торговое помещение",
+   "lat": 54.7388611,
+   "lon": 55.9953533,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 347
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/garazhi_i_mashinomesta/garazh_20_m_4556232999",
+   "url": "https://www.avito.ru/ufa/garazhi_i_mashinomesta/garazh_20_m_4556232999",
+   "source": "Авито",
+   "avito_id": "4556232999",
+   "address": "улица Трамвайная, 16/4",
+   "address_raw": "Трамвайная ул., 16/4",
+   "title": "Гараж, 20 м²",
+   "area": 20.0,
+   "price": 3000,
+   "category": "торговое помещение",
+   "lat": 54.7976097,
+   "lon": 56.1031631,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Училище № 2",
+    "m": 1031
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kvartiry/2-k._kvartira_54_m_59_et._3645697205",
+   "url": "https://www.avito.ru/ufa/kvartiry/2-k._kvartira_54_m_59_et._3645697205",
+   "source": "Авито",
+   "avito_id": "3645697205",
+   "address": "улица Просвещения, д",
+   "address_raw": "ул. Просвещения, д",
+   "title": "2-к. квартира, 54 м², 5/9 эт.",
+   "area": 54.0,
+   "price": 27000,
+   "category": "торговое помещение",
+   "lat": 54.688932,
+   "lon": 55.9695464,
+   "geo_precision": "street",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимский юридический институт МВД России",
+    "m": 1908
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   }
  ],
  "skipped": [
@@ -5275,6 +5509,34 @@
   {
    "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_80_m_8236742793",
    "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kvartiry/2-k._kvartira_505_m_29_et._2378765094",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/doma_dachi_kottedzhi/2-k._dom_38_m_3127451304",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kvartiry/kvartira-studiya_25_m_2727_et._8424504184",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kvartiry/kvartira-studiya_214_m_725_et._8501013223",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kvartiry/2-k._kvartira_55_m_1217_et._8504956538",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kvartiry/1-k._kvartira_36_m_210_et._8554391408",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kvartiry/2-k._kvartira_55_m_1825_et._8527616225",
+   "reason": "адрес не найден в объявлении"
   }
  ],
  "no_coords": [
@@ -5815,6 +6077,40 @@
    "title": "Офис, 80 м²",
    "area": 80.0,
    "price": 45000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/doma_dachi_kottedzhi/dom_120_m_na_uchastke_73_sot._8512627737",
+   "url": "https://www.avito.ru/ufa/doma_dachi_kottedzhi/dom_120_m_na_uchastke_73_sot._8512627737",
+   "source": "Авито",
+   "avito_id": "8512627737",
+   "address": "село Нагаево, улица Янтарная, 64",
+   "address_raw": "С. Нагаево, Янтарная ул., 64",
+   "title": "Дом 120 м² на участке 7,3 сот.",
+   "area": 120.0,
+   "price": 42000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_v_bulgakovo_7769050655",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_v_bulgakovo_7769050655",
+   "source": "Авито",
+   "avito_id": "7769050655",
+   "address": "село Булгаково, улица Свободы, 7",
+   "address_raw": "С. Булгаково, ул. Свободы, 7",
+   "title": "Аренда в Булгаково",
+   "area": null,
+   "price": 53000,
    "category": "торговое помещение",
    "lat": null,
    "lon": null,
