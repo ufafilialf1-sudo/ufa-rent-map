@@ -328,6 +328,19 @@
    }
   ]
  },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_510_m_2211338392": {
+  "checked_at": "2026-12-01",
+  "anchors": [
+   {
+    "name": "Пятёрочка",
+    "dist_m": 406,
+    "lat": 54.7413601,
+    "lon": 55.7942231,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
  "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_204.2_m_8271956402": {
   "checked_at": "2026-12-01",
   "anchors": [
@@ -629,6 +642,27 @@
     "dist_m": 737,
     "lat": 54.6310091,
     "lon": 56.0979145,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_58_m_v_magazine_pyaterochka_7728004729": {
+  "checked_at": "2026-12-01",
+  "anchors": [
+   {
+    "name": "Пятёрочка",
+    "dist_m": 9,
+    "lat": 54.6063271,
+    "lon": 56.1851133,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Монетка",
+    "dist_m": 1020,
+    "lat": 54.6101867,
+    "lon": 56.1707585,
     "kind": "магазин",
     "verified": false
    }
@@ -4743,6 +4777,19 @@
    }
   ]
  },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_42_m_8201427823": {
+  "checked_at": "2026-12-01",
+  "anchors": [
+   {
+    "name": "Пятёрочка",
+    "dist_m": 688,
+    "lat": 54.6063271,
+    "lon": 56.1851133,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
  "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_36.5_m_8183185065": {
   "checked_at": "2026-12-01",
   "anchors": [
@@ -5003,6 +5050,27 @@
     "dist_m": 1237,
     "lat": 54.7060394,
     "lon": 55.8349621,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_4961765519": {
+  "checked_at": "2026-12-01",
+  "anchors": [
+   {
+    "name": "Пятёрочка",
+    "dist_m": 214,
+    "lat": 54.6105823,
+    "lon": 56.1691036,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Монетка",
+    "dist_m": 329,
+    "lat": 54.6101867,
+    "lon": 56.1707585,
     "kind": "магазин",
     "verified": false
    }
@@ -6160,6 +6228,19 @@
    }
   ]
  },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_50_m_8493707281": {
+  "checked_at": "2026-12-01",
+  "anchors": [
+   {
+    "name": "Пятёрочка",
+    "dist_m": 169,
+    "lat": 54.7922699,
+    "lon": 56.2660269,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
  "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_45_m_8640956385": {
   "checked_at": "2026-12-01",
   "anchors": [
@@ -6441,6 +6522,27 @@
     "dist_m": 431,
     "lat": 54.7019262,
     "lon": 55.9507564,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_v_arendu_v_nagaevoakberdino_8316554617": {
+  "checked_at": "2026-12-01",
+  "anchors": [
+   {
+    "name": "Монетка",
+    "dist_m": 357,
+    "lat": 54.6101867,
+    "lon": 56.1707585,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Пятёрочка",
+    "dist_m": 472,
+    "lat": 54.6105823,
+    "lon": 56.1691036,
     "kind": "магазин",
     "verified": false
    }

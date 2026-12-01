@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T14:15:12",
+ "generated_at": "2026-12-01T14:29:56",
  "checked_at": "2026-12-01",
  "source": "Авито",
  "counts": {},
@@ -265,11 +265,19 @@
    "area": 510.0,
    "price": 750,
    "category": "помещение свободного назначения",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
+   "lat": 54.7392531,
+   "lon": 55.7993832,
+   "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимский техникум железнодорожного транспорта",
+    "m": 3471
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_204.2_m_8271956402",
@@ -457,11 +465,19 @@
    "area": 58.0,
    "price": 35000,
    "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
+   "lat": 54.6062488,
+   "lon": 56.1850626,
+   "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимский юридический институт МВД России",
+    "m": 15411
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/vysokiy_avto_i_peshiy_traffik_parkovka_282.8_m_8495033467",
@@ -2784,11 +2800,19 @@
    "area": 42.0,
    "price": 35000,
    "category": "помещение свободного назначения",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
+   "lat": 54.6032903,
+   "lon": 56.1944177,
+   "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимский юридический институт МВД России",
+    "m": 16087
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_36.5_m_8183185065",
@@ -2926,11 +2950,19 @@
    "area": null,
    "price": 25000,
    "category": "помещение свободного назначения",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
+   "lat": 54.6114078,
+   "lon": 56.1661059,
+   "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимский юридический институт МВД России",
+    "m": 14104
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_90_m_4690935252",
@@ -3660,11 +3692,19 @@
    "area": 50.0,
    "price": 40000,
    "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
+   "lat": 54.7937544,
+   "lon": 56.2654748,
+   "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимский филиал МГГУ имени Шолохова",
+    "m": 8483
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_45_m_8640956385",
@@ -3827,11 +3867,19 @@
    "area": null,
    "price": 49900,
    "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
+   "lat": 54.6087,
+   "lon": 56.1756807,
+   "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимский юридический институт МВД России",
+    "m": 14770
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_42_m_8501325498",
@@ -7325,40 +7373,6 @@
  ],
  "no_coords": [
   {
-   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_510_m_2211338392",
-   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_510_m_2211338392",
-   "source": "Авито",
-   "avito_id": "2211338392",
-   "address": "деревня Мармылево, улица Сосновая, 2",
-   "address_raw": "Д. Мармылево, Сосновая ул., 2",
-   "title": "Свободного назначения, 510 м²",
-   "area": 510.0,
-   "price": 750,
-   "category": "помещение свободного назначения",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
-   "status": "actual",
-   "checked_at": "2026-12-01"
-  },
-  {
-   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_58_m_v_magazine_pyaterochka_7728004729",
-   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_58_m_v_magazine_pyaterochka_7728004729",
-   "source": "Авито",
-   "avito_id": "7728004729",
-   "address": "село Акбердино, улица Аквалангистов, 2/3",
-   "address_raw": "С. Акбердино, ул. Аквалангистов, 2/3",
-   "title": "Торговая площадь, 58 м² в магазине \"Пятерочка\"",
-   "area": 58.0,
-   "price": 35000,
-   "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
-   "status": "actual",
-   "checked_at": "2026-12-01"
-  },
-  {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_33.6_m_764353502",
    "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_33.6_m_764353502",
    "source": "Авито",
@@ -7469,40 +7483,6 @@
    "checked_at": "2026-12-01"
   },
   {
-   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_42_m_8201427823",
-   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_42_m_8201427823",
-   "source": "Авито",
-   "avito_id": "8201427823",
-   "address": "село Акбердино, улица Северная, 10/2А",
-   "address_raw": "С. Акбердино, Северная ул., 10/2А",
-   "title": "Свободного назначения, 42 м²",
-   "area": 42.0,
-   "price": 35000,
-   "category": "помещение свободного назначения",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
-   "status": "actual",
-   "checked_at": "2026-12-01"
-  },
-  {
-   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_4961765519",
-   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_4961765519",
-   "source": "Авито",
-   "avito_id": "4961765519",
-   "address": "село Акбердино, улица Юбилейная, 2/5",
-   "address_raw": "С. Акбердино, Юбилейная ул., 2/5",
-   "title": "Свободного назначения",
-   "area": null,
-   "price": 25000,
-   "category": "помещение свободного назначения",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
-   "status": "actual",
-   "checked_at": "2026-12-01"
-  },
-  {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_93_m_2871296618",
    "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_93_m_2871296618",
    "source": "Авито",
@@ -7513,40 +7493,6 @@
    "area": 93.0,
    "price": 300,
    "category": "помещение свободного назначения",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
-   "status": "actual",
-   "checked_at": "2026-12-01"
-  },
-  {
-   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_50_m_8493707281",
-   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_50_m_8493707281",
-   "source": "Авито",
-   "avito_id": "8493707281",
-   "address": "деревня Дорогино, бульвар Молодёжи, 2",
-   "address_raw": "Д. Дорогино, б-р Молодёжи, 2",
-   "title": "Торговая площадь, 50 м²",
-   "area": 50.0,
-   "price": 40000,
-   "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
-   "status": "actual",
-   "checked_at": "2026-12-01"
-  },
-  {
-   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_v_arendu_v_nagaevoakberdino_8316554617",
-   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_v_arendu_v_nagaevoakberdino_8316554617",
-   "source": "Авито",
-   "avito_id": "8316554617",
-   "address": "село Акбердино, улица Рами Гарипова, 14",
-   "address_raw": "С. Акбердино, ул. Рами Гарипова, 14",
-   "title": "Помещение в аренду в Нагаево/Акбердино",
-   "area": null,
-   "price": 49900,
-   "category": "торговое помещение",
    "lat": null,
    "lon": null,
    "geo_precision": "none",
