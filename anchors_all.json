@@ -5613,5 +5613,111 @@
     "verified": false
    }
   ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/prodam_pomeschenie_svobodnogo_naznacheniya_212_m_7561499467": {
+  "checked_at": "2026-12-01",
+  "anchors": [
+   {
+    "name": "Пятёрочка",
+    "dist_m": 74,
+    "lat": 54.6963805,
+    "lon": 55.9905504,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Магнит",
+    "dist_m": 217,
+    "lat": 54.6977378,
+    "lon": 55.9910081,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Магнит у Дома",
+    "dist_m": 279,
+    "lat": 54.698339,
+    "lon": 55.9909924,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Монетка",
+    "dist_m": 433,
+    "lat": 54.6968759,
+    "lon": 55.996213,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Перекрёсток",
+    "dist_m": 1458,
+    "lat": 54.707686,
+    "lon": 55.99978,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
+ },
+ "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_15.7_m_7354580252": {
+  "checked_at": "2026-12-01",
+  "anchors": [
+   {
+    "name": "Чижик",
+    "dist_m": 298,
+    "lat": 54.7046549,
+    "lon": 55.8441255,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Магнит",
+    "dist_m": 386,
+    "lat": 54.7054206,
+    "lon": 55.846743,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Пятёрочка",
+    "dist_m": 467,
+    "lat": 54.7064009,
+    "lon": 55.8339117,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Перекресток",
+    "dist_m": 629,
+    "lat": 54.7109893,
+    "lon": 55.8347534,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Монетка",
+    "dist_m": 967,
+    "lat": 54.7004541,
+    "lon": 55.8307063,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Магнит у дома",
+    "dist_m": 1192,
+    "lat": 54.7172372,
+    "lon": 55.8446651,
+    "kind": "магазин",
+    "verified": false
+   },
+   {
+    "name": "Красное белое",
+    "dist_m": 1366,
+    "lat": 54.6999443,
+    "lon": 55.8589015,
+    "kind": "магазин",
+    "verified": false
+   }
+  ]
  }
 }

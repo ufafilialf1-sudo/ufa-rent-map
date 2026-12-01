@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T07:28:54",
+ "generated_at": "2026-12-01T08:31:36",
  "checked_at": "2026-12-01",
  "source": "Авито",
  "counts": {},
@@ -3420,6 +3420,73 @@
     "name": "Общежитие ФА",
     "m": 52
    }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/prodam_pomeschenie_svobodnogo_naznacheniya_212_m_7561499467",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/prodam_pomeschenie_svobodnogo_naznacheniya_212_m_7561499467",
+   "source": "Авито",
+   "avito_id": "7561499467",
+   "address": "улица Армавирская, 9/1",
+   "address_raw": "Армавирская ул., 9/1",
+   "title": "Продам помещение свободного назначения, 212 м²",
+   "area": 212.0,
+   "price": 19500000,
+   "category": "помещение свободного назначения",
+   "lat": 54.6959476,
+   "lon": 55.9896717,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Академия ВЭГУ",
+    "m": 567
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_97.9_m_8509013458",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_97.9_m_8509013458",
+   "source": "Авито",
+   "avito_id": "8509013458",
+   "address": "Орджоникидзевский район, улица Адмирала Макарова, 24/2",
+   "address_raw": "Орджоникидзевский район, ул. Адмирала Макарова, 24/2",
+   "title": "Свободного назначения, 97.9 м²",
+   "area": 97.9,
+   "price": 4895000,
+   "category": "помещение свободного назначения",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_15.7_m_7354580252",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_15.7_m_7354580252",
+   "source": "Авито",
+   "avito_id": "7354580252",
+   "address": "улица Дагестанская, 13/1",
+   "address_raw": "Дагестанская ул., 13/1",
+   "title": "Свободного назначения, 15.7 м²",
+   "area": 15.7,
+   "price": 3300000,
+   "category": "помещение свободного назначения",
+   "lat": 54.7067135,
+   "lon": 55.841159,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Профессиональное училище № 44",
+    "m": 1033
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   }
  ],
  "skipped": [
@@ -4790,6 +4857,54 @@
   {
    "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_v_magaz._monetka_54.2_m_pod_torgovlyu_uslugi_8129055618",
    "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/proizvodstvenno-skladskaya_baza_46845_m_8501672213",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_8314989510",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/gab_9.5_let_na_traffike_39_m_8527568601",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_50_m_1986403177",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/avtobazastologistikaproizvodstvo520m_zu_36s_8076635229",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/gab_na_trafike_parkovka_dostup_247_20_m_8464609665",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_111.1_m_8392598548",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/prodam_pomeschenie_svobodnogo_naznacheniya_60_m_8361315622",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/podval_360m_potolki_5m_otdelnyy_vhod_8557076954",
+   "category": "не определён"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_257_m_8396921754",
+   "category": "офис"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sklad_8417996271",
+   "category": "склад"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_172.81_m_3306758380",
+   "reason": "адрес не найден в объявлении"
   }
  ],
  "no_coords": [
@@ -5229,6 +5344,23 @@
    "area": 35.0,
    "price": 20000,
    "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_97.9_m_8509013458",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_97.9_m_8509013458",
+   "source": "Авито",
+   "avito_id": "8509013458",
+   "address": "Орджоникидзевский район, улица Адмирала Макарова, 24/2",
+   "address_raw": "Орджоникидзевский район, ул. Адмирала Макарова, 24/2",
+   "title": "Свободного назначения, 97.9 м²",
+   "area": 97.9,
+   "price": 4895000,
+   "category": "помещение свободного назначения",
    "lat": null,
    "lon": null,
    "geo_precision": "none",
