@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T06:28:52",
+ "generated_at": "2026-12-01T07:28:54",
  "checked_at": "2026-12-01",
  "source": "Авито",
  "counts": {},
@@ -3228,6 +3228,198 @@
     "name": "",
     "m": 859
    }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/kladovka_7788562931",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/kladovka_7788562931",
+   "source": "Авито",
+   "avito_id": "7788562931",
+   "address": "улица 50 лет СССР, д",
+   "address_raw": "Уфа, ул. 50 лет СССР, д",
+   "title": "Кладовка",
+   "area": null,
+   "price": 1782,
+   "category": "торговое помещение",
+   "lat": 54.7539291,
+   "lon": 56.0092683,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "Уфимский колледж отраслевых технологий",
+    "m": 762
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_mozhem_predostavit_mebel_32_m_8545474838",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_mozhem_predostavit_mebel_32_m_8545474838",
+   "source": "Авито",
+   "avito_id": "8545474838",
+   "address": "улица Достоевского, д",
+   "address_raw": "ул. Достоевского, д",
+   "title": "Офис, можем предоставить мебель, 32 м²",
+   "area": 32.0,
+   "price": 20000,
+   "category": "торговое помещение",
+   "lat": 54.7297421,
+   "lon": 55.9748482,
+   "geo_precision": "street",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 218
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_35_m_2109397709",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_35_m_2109397709",
+   "source": "Авито",
+   "avito_id": "2109397709",
+   "address": "улица Демская, 33А",
+   "address_raw": "Демская ул., 33А",
+   "title": "Офис, 35 м²",
+   "area": 35.0,
+   "price": 20000,
+   "category": "торговое помещение",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_kladovoy_8108403874",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_kladovoy_8108403874",
+   "source": "Авито",
+   "avito_id": "8108403874",
+   "address": "улица 50 лет СССР, д",
+   "address_raw": "Уфа, ул. 50 лет СССР, д",
+   "title": "Аренда кладовой",
+   "area": null,
+   "price": 1782,
+   "category": "торговое помещение",
+   "lat": 54.7539291,
+   "lon": 56.0092683,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "Уфимский колледж отраслевых технологий",
+    "m": 762
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_17.6_m_4312693205",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_17.6_m_4312693205",
+   "source": "Авито",
+   "avito_id": "4312693205",
+   "address": "улица Владивостокская, 2/1",
+   "address_raw": "Владивостокская ул., 2/1",
+   "title": "Офис, 17.6 м²",
+   "area": 17.6,
+   "price": 800,
+   "category": "торговое помещение",
+   "lat": 54.7270296,
+   "lon": 55.9876327,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 426
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/avtoservis_8543904261",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/avtoservis_8543904261",
+   "source": "Авито",
+   "avito_id": "8543904261",
+   "address": "улица Интернациональная, 12",
+   "address_raw": "Интернациональная ул., 12",
+   "title": "Автосервис",
+   "area": null,
+   "price": 140000,
+   "category": "торговое помещение",
+   "lat": 54.7012529,
+   "lon": 56.2573164,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 12397
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_37_m_v_magazine_ts_pyaterochka_4625047545",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_37_m_v_magazine_ts_pyaterochka_4625047545",
+   "source": "Авито",
+   "avito_id": "4625047545",
+   "address": "улица Вологодская, 38",
+   "address_raw": "Вологодская ул., 38",
+   "title": "Торговая площадь, 37 м² в магазине тс Пятёрочка",
+   "area": 37.0,
+   "price": 27000,
+   "category": "торговое помещение",
+   "lat": 54.8118159,
+   "lon": 56.1278734,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Башкирский социально-экономический техникум",
+    "m": 686
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_po_ayskoy_87_7342312833",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/arenda_po_ayskoy_87_7342312833",
+   "source": "Авито",
+   "avito_id": "7342312833",
+   "address": "улица Айская, 87",
+   "address_raw": "Айская ул., 87",
+   "title": "Аренда по Айской 87",
+   "area": null,
+   "price": 8745000,
+   "category": "торговое помещение",
+   "lat": 54.7361373,
+   "lon": 55.9804164,
+   "geo_precision": "building",
+   "status": "actual",
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "Общежитие ФА",
+    "m": 52
+   }
   }
  ],
  "skipped": [
@@ -4578,6 +4770,26 @@
   {
    "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_78.9_m_8501366967",
    "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_115.8_m_8466335860",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/stilnyy_kabinet_v_stile_loft_idealno_dlya_byuti-s_8486699674",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/kaferestoran_1477m2_8534771644",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_svobodnogo_naznacheniya_20_kv.m_8337967325",
+   "reason": "адрес не найден в объявлении"
+  },
+  {
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/sdam_v_magaz._monetka_54.2_m_pod_torgovlyu_uslugi_8129055618",
+   "reason": "адрес не найден в объявлении"
   }
  ],
  "no_coords": [
@@ -5000,6 +5212,23 @@
    "area": 280.0,
    "price": 70000,
    "category": "помещение свободного назначения",
+   "lat": null,
+   "lon": null,
+   "geo_precision": "none",
+   "status": "actual",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_35_m_2109397709",
+   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_35_m_2109397709",
+   "source": "Авито",
+   "avito_id": "2109397709",
+   "address": "улица Демская, 33А",
+   "address_raw": "Демская ул., 33А",
+   "title": "Офис, 35 м²",
+   "area": 35.0,
+   "price": 20000,
+   "category": "торговое помещение",
    "lat": null,
    "lon": null,
    "geo_precision": "none",
