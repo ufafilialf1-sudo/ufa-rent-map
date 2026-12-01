@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:50:35",
+ "generated_at": "2026-12-01T16:16:00",
  "checked_at": "2026-12-01",
  "source": "Авито",
  "counts": {},
@@ -3070,11 +3070,19 @@
    "area": null,
    "price": 35000,
    "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
+   "lat": 54.7879142,
+   "lon": 56.1222016,
+   "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 700
+   }
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_pomeschenie_948_m_na_1_etazhe_krasnaya_lin_2549142485",
@@ -3513,11 +3521,19 @@
    "area": 310.0,
    "price": 250000,
    "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
+   "lat": 54.479942,
+   "lon": 55.8744265,
+   "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимский юридический институт МВД России",
+    "m": 25008
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/tsentr_demy._torgovoe_pomeschenie_51_kvm_uhtomskogo_17_8438079943",
@@ -10164,11 +10180,19 @@
    "area": null,
    "price": 264220,
    "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
+   "lat": 54.7847505,
+   "lon": 56.1244002,
+   "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 575
+   }
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_51_m_7764884899",
@@ -10306,11 +10330,19 @@
    "area": 100.0,
    "price": 100000,
    "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
+   "lat": 54.7847505,
+   "lon": 56.1244002,
+   "geo_precision": "street",
    "status": "actual",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "",
+    "m": 1000000
+   },
+   "dorm": {
+    "name": "",
+    "m": 575
+   }
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/bulvar_tuhvata_yanabi_d._321_pod_med.tsentr_300_7465358330",
@@ -11825,11 +11857,19 @@
    "area": null,
    "price": 2224640,
    "category": "помещение свободного назначения",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
+   "lat": 54.7360892,
+   "lon": 55.9934785,
+   "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Профессиональный лицей полиграфистов № 1",
+    "m": 574
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofisnoe_pomeschnie_23_kv.m_8414505084",
@@ -12042,11 +12082,19 @@
    "area": 118.0,
    "price": 177000,
    "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
+   "lat": 54.7360892,
+   "lon": 55.9934785,
+   "geo_precision": "street",
    "status": "actual",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Профессиональный лицей полиграфистов № 1",
+    "m": 574
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/ofis_18_m_1_etazh_otdelnyy_vhodtsentr_8607968015",
@@ -12134,11 +12182,19 @@
    "area": 30.0,
    "price": 45000,
    "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
+   "lat": 54.7360892,
+   "lon": 55.9934785,
+   "geo_precision": "street",
    "status": "actual",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Профессиональный лицей полиграфистов № 1",
+    "m": 574
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovaya_ploschad_12_m_3878991636",
@@ -12561,11 +12617,19 @@
    "area": 115.3,
    "price": 12200000,
    "category": "помещение свободного назначения",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
+   "lat": 54.650939,
+   "lon": 55.9250902,
+   "geo_precision": "building",
    "status": "actual",
-   "checked_at": "2026-12-01"
+   "checked_at": "2026-12-01",
+   "vuz": {
+    "name": "Уфимский юридический институт МВД России",
+    "m": 6644
+   },
+   "dorm": {
+    "name": "",
+    "m": 1000000
+   }
   },
   {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/pomeschenie_33_m_na_krasnoy_linii_u_dvortsa_sporta_8581617406",
@@ -14161,23 +14225,6 @@
    "checked_at": "2026-12-01"
   },
   {
-   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/bulvar_tuhvata_yanabi_d._321_24.1_m2_4938021332",
-   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/bulvar_tuhvata_yanabi_d._321_24.1_m2_4938021332",
-   "source": "Авито",
-   "avito_id": "4938021332",
-   "address": "бульвар Тухвата Янаби, 24.1 м2",
-   "address_raw": "Бульвар Тухвата Янаби, 24.1 м2",
-   "title": "Бульвар Тухвата Янаби, д. 32/1, 24.1 м2",
-   "area": null,
-   "price": 35000,
-   "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
-   "status": "actual",
-   "checked_at": "2026-12-01"
-  },
-  {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_pomeschenie_948_m_na_1_etazhe_krasnaya_lin_2549142485",
    "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_pomeschenie_948_m_na_1_etazhe_krasnaya_lin_2549142485",
    "source": "Авито",
@@ -14247,23 +14294,6 @@
    "area": 30.0,
    "price": 60000,
    "category": "помещение свободного назначения",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
-   "status": "actual",
-   "checked_at": "2026-12-01"
-  },
-  {
-   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/kommercheskoe_pomeschenie_8495195505",
-   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/kommercheskoe_pomeschenie_8495195505",
-   "source": "Авито",
-   "avito_id": "8495195505",
-   "address": "бульвар Габдрахмана Кадырова, 45Арт",
-   "address_raw": "б-р Габдрахмана Кадырова, 45Арт",
-   "title": "Коммерческое помещение",
-   "area": 310.0,
-   "price": 250000,
-   "category": "торговое помещение",
    "lat": null,
    "lon": null,
    "geo_precision": "none",
@@ -14730,40 +14760,6 @@
    "checked_at": "2026-12-01"
   },
   {
-   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/bulvar_tuhvata_yanabi_d._321_49.4_m2_4937748669",
-   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/bulvar_tuhvata_yanabi_d._321_49.4_m2_4937748669",
-   "source": "Авито",
-   "avito_id": "4937748669",
-   "address": "бульвар Тухвата Янаби, 49.4 м2",
-   "address_raw": "Бульвар Тухвата Янаби, 49.4 м2",
-   "title": "Бульвар Тухвата Янаби, д. 32/1, 49.4 м2",
-   "area": null,
-   "price": 264220,
-   "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
-   "status": "actual",
-   "checked_at": "2026-12-01"
-  },
-  {
-   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/bulvar_tuhvata_yanabi_d._321_100_m_8073004402",
-   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/bulvar_tuhvata_yanabi_d._321_100_m_8073004402",
-   "source": "Авито",
-   "avito_id": "8073004402",
-   "address": "бульвар Тухвата Янаби, 100 м²",
-   "address_raw": "Бульвар Тухвата Янаби, 100 м²",
-   "title": "Бульвар Тухвата Янаби, д. 32/1, 100 м²",
-   "area": 100.0,
-   "price": 100000,
-   "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
-   "status": "actual",
-   "checked_at": "2026-12-01"
-  },
-  {
    "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/gab._ofis_s_arendatorom_13.1_m_v_samom_tsentre_ufy_8640810336",
    "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/gab._ofis_s_arendatorom_13.1_m_v_samom_tsentre_ufy_8640810336",
    "source": "Авито",
@@ -14866,57 +14862,6 @@
    "checked_at": "2026-12-01"
   },
   {
-   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_pomeschenie_v_zhk_s_novym_remontom_187m2_8509015294",
-   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/torgovoe_pomeschenie_v_zhk_s_novym_remontom_187m2_8509015294",
-   "source": "Авито",
-   "avito_id": "8509015294",
-   "address": "Советский район, улица Пархоменко, 156",
-   "address_raw": "Советский район, ул. Пархоменко, 156",
-   "title": "Торговое помещение в ЖК с новым ремонтом 187м2",
-   "area": null,
-   "price": 2224640,
-   "category": "помещение свободного назначения",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
-   "status": "actual",
-   "checked_at": "2026-12-01"
-  },
-  {
-   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/tsentr_trafik_otdelnyy_vhod_118_m_parkovka_8446148732",
-   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/tsentr_trafik_otdelnyy_vhod_118_m_parkovka_8446148732",
-   "source": "Авито",
-   "avito_id": "8446148732",
-   "address": "Советский район, бульвар Ибрагимова, д",
-   "address_raw": "Советский район, б-р Ибрагимова, д",
-   "title": "Центр, трафик, отдельный вход 118 м, парковка",
-   "area": 118.0,
-   "price": 177000,
-   "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
-   "status": "actual",
-   "checked_at": "2026-12-01"
-  },
-  {
-   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/tsentr_trafik_otdelnyy_vhod_30_m_parkovka_8387076200",
-   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/tsentr_trafik_otdelnyy_vhod_30_m_parkovka_8387076200",
-   "source": "Авито",
-   "avito_id": "8387076200",
-   "address": "Советский район, бульвар Ибрагимова, д",
-   "address_raw": "Советский район, б-р Ибрагимова, д",
-   "title": "Центр, трафик, отдельный вход 30 м, парковка",
-   "area": 30.0,
-   "price": 45000,
-   "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
-   "status": "actual",
-   "checked_at": "2026-12-01"
-  },
-  {
    "id": "https://www.avito.ru/kazan/kommercheskaya_nedvizhimost/arenda_pomescheniya_19_m_s_mokroy_tochkoy_7868786452",
    "url": "https://www.avito.ru/kazan/kommercheskaya_nedvizhimost/arenda_pomescheniya_19_m_s_mokroy_tochkoy_7868786452",
    "source": "Авито",
@@ -14995,23 +14940,6 @@
    "area": null,
    "price": 12500000,
    "category": "торговое помещение",
-   "lat": null,
-   "lon": null,
-   "geo_precision": "none",
-   "status": "actual",
-   "checked_at": "2026-12-01"
-  },
-  {
-   "id": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_115.3_m_7848609550",
-   "url": "https://www.avito.ru/ufa/kommercheskaya_nedvizhimost/svobodnogo_naznacheniya_115.3_m_7848609550",
-   "source": "Авито",
-   "avito_id": "7848609550",
-   "address": "мкр. Цветы Башкирии. Помещение 115, 3",
-   "address_raw": "мкр. Цветы Башкирии. Помещение 115,3",
-   "title": "Свободного назначения, 115.3 м²",
-   "area": 115.3,
-   "price": 12200000,
-   "category": "помещение свободного назначения",
    "lat": null,
    "lon": null,
    "geo_precision": "none",
